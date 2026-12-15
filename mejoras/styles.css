@@ -238,15 +238,18 @@ footer {
 
 /* Adaptación de los contenidos a pantallas pequeñas */
 @media (max-width: 640px) {
+    /* Reducir márgenes y rellenos del contenido en móviles */
     main {
         margin: 0.75rem;
         padding: 1rem;
     }
 
+    /* Reducir el relleno de los formularios en móviles */
     form {
         padding: 1rem;
     }
 
+    /* Separar los enlaces del menú en móviles */
     nav a {
         margin: 0.3em;
     }
