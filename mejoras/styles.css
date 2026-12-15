@@ -751,3 +751,40 @@ body.restaurante-home footer {
         animation: none;
     }
 }
+
+
+/* Fondo animado compartido para todas las páginas excepto el horario de clase
+   y los dos formularios de prácticas, que conservan el diseño del profesor. */
+body.general-page {
+    background-color: #24120f;
+    background-image:
+        linear-gradient(rgba(25, 12, 12, 0.22), rgba(25, 12, 12, 0.22)),
+        url("../fondo-chino.svg");
+    background-size: cover, 100% auto;
+    background-position: center center, 0 0;
+    background-attachment: fixed;
+    animation: desplazamiento-fondo-chino 55s linear infinite alternate;
+}
+
+/* Panel claro para que el texto y las imágenes sigan siendo legibles */
+body.general-page main {
+    background-color: rgba(255, 250, 239, 0.94);
+    border: 2px solid #c58a3b;
+    box-shadow: 0 0.7rem 2rem rgba(0, 0, 0, 0.30);
+}
+
+/* En pantallas pequeñas, usar el fondo fijo sin desplazarlo */
+@media (max-width: 700px) {
+    body.general-page {
+        background-size: cover, auto 100%;
+        background-attachment: scroll;
+        animation: none;
+    }
+}
+
+/* Accesibilidad: respetar la preferencia del usuario de reducir movimiento */
+@media (prefers-reduced-motion: reduce) {
+    body.general-page {
+        animation: none;
+    }
+}
