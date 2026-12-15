@@ -5,41 +5,46 @@
     <meta charset="UTF-8">
     <link rel="stylesheet" type="text/css" href="/mejoras/styles.css"/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="author" content="Cristina Corina Tnasie">
+    <meta name="author" content="Cristina Corina Tanasie">
     <meta name="description" content="Formulario de reserva de mesa para el restaurante">
     <meta name="keywords" content="restaurante, reserva, mesa, formulario, contacto">
     <title>Haz una reserva</title>
     <link rel="icon" type="image/x-icon" href="../img/favicon.ico">  
 </head>
-    <nav>
-        <a href="../pdf/index.html">Volver al Restaurante</a>
-    </nav>
 <body>
-
-    <h1>Haz una reserva</h1>
+    <header><h1>Haz una reserva</h1></header>
+    <nav><a href="../pdf/index.html">Volver al Restaurante</a></nav>
+    <main>
 
     <form action="#" method="post">
 
         <!-- Fila 1 -->
-        <input type="text" name="nombre" placeholder="Su nombre" style="width: 300px;">
+        <label for="nombre">Nombre</label>
+        <input id="nombre" type="text" name="nombre" placeholder="Su nombre" autocomplete="name" required style="width: 300px;">
 
-        <input type="number" name="clientes" placeholder="Número de clientes" style="width: 300px;">
+        <label for="clientes">Número de clientes</label>
+        <input id="clientes" type="number" name="clientes" min="1" max="30" step="1" placeholder="Número de clientes" required style="width: 300px;">
         <br><br>
 
         <!-- Fila 2 -->
-        <input type="email" name="email" placeholder="Su correo electrónico" style="width: 300px;">
+        <label for="email">Correo electrónico</label>
+        <input id="email" type="email" name="email" placeholder="Su correo electrónico" autocomplete="email" required style="width: 300px;">
 
-        <input type="tel" name="telefono" placeholder="su teléfono" style="width: 300px;">
+        <label for="telefono">Teléfono</label>
+        <input id="telefono" type="tel" name="telefono" placeholder="Su teléfono" autocomplete="tel" required style="width: 300px;">
         <br><br>
 
         <!-- Fila 3 -->
-        <input type="date" name="fecha" placeholder="Fecha de la reserva" style="width: 300px;">
+        <label for="fecha">Fecha de la reserva</label>
+        <input id="fecha" type="date" name="fecha" required style="width: 300px;">
 
-        <input type="time" name="hora" placeholder="Hora de la reserva" style="width: 300px;">
+        <label for="hora">Hora de la reserva</label>
+        <input id="hora" type="time" name="hora" required style="width: 300px;">
         <br><br>
 
         <!-- Fila 4 -->
-        <input type="text" name="mensaje" placeholder="Su mensaje" style="width: 635px;">
+        <label for="mensaje">Observaciones</label>
+        <input id="mensaje" type="text" name="mensaje" placeholder="Su mensaje" style="width: 635px;">
         <br><br>
 
         <!-- Botón de envío -->
@@ -50,7 +55,8 @@
         <p><small>Si desea saber cómo protegemos sus datos, consulte nuestra <a href="#">Política de privacidad</a></small></p>
 
     </form>
-
+    </main>
+    <footer>© 2026</footer>
 </body>
 
 </html>
