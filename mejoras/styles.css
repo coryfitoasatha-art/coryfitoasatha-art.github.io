@@ -1228,3 +1228,435 @@ body.restaurante-home footer.restaurante-pie {
         transition: none;
     }
 }
+
+
+/* =========================================================
+   PORTADA DE LAS PRÁCTICAS DE DESARROLLO WEB
+   ========================================================= */
+
+/* Cabecera de bienvenida con azul profundo y detalle dorado */
+body.inicio-practicas-page header.inicio-cabecera {
+    padding: 1.65rem 1rem 1.45rem;
+    color: #ffffff;
+    background: linear-gradient(120deg, #162c52, #315c91 58%, #547eb0);
+    border-bottom: 0.25rem solid #e6b85d;
+}
+
+/* Línea superior que identifica el tipo de proyecto */
+.inicio-sobrelinea {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin: 0 0 0.35rem;
+    color: #ffe2a1;
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+}
+
+/* Título principal de la portada */
+body.inicio-practicas-page .inicio-cabecera h1 {
+    margin: 0.1rem 0 0.35rem;
+    color: #ffffff;
+    font-size: clamp(1.7rem, 3.5vw, 2.45rem);
+    line-height: 1.2;
+}
+
+/* Nombre de la alumna con un estilo discreto */
+body.inicio-practicas-page #nombre {
+    display: inline-block;
+    margin: 0.25rem 0 0;
+    padding: 0.25rem 0.9rem;
+    color: #fff3d4;
+    background: rgba(15, 31, 59, 0.35);
+    border: 1px solid rgba(255, 227, 170, 0.4);
+    border-radius: 2rem;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+/* Barra de navegación de la página de prácticas */
+body.inicio-practicas-page nav.inicio-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.65rem;
+    padding: 0.8rem 1rem;
+    background: #172947;
+    border-bottom: 1px solid #d5a74e;
+}
+
+/* Enlaces de navegación con iconos */
+.inicio-nav a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin: 0;
+    padding: 0.45rem 1rem;
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 2rem;
+    text-decoration: none;
+    transition: color 180ms ease, background-color 180ms ease, transform 180ms ease;
+}
+
+/* Efecto hover en los enlaces de navegación */
+.inicio-nav a:hover {
+    color: #1b3153;
+    background: #ffe0a0;
+    text-decoration: none;
+    transform: translateY(-2px);
+}
+
+/* Panel principal centrado de la portada */
+body.inicio-practicas-page main.inicio-practicas {
+    width: min(94%, 1180px);
+    max-width: 1180px;
+    min-height: 0;
+    margin: 2rem auto;
+    padding: clamp(1rem, 2.7vw, 2rem);
+    background: rgba(255, 250, 239, 0.97);
+    border: 2px solid #c58a3b;
+    border-radius: 1.35rem;
+    box-shadow: 0 0.8rem 2rem rgba(0, 0, 0, 0.3);
+}
+
+/* Distribución de la imagen y el texto de bienvenida */
+.inicio-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(18rem, 0.95fr);
+    align-items: stretch;
+    gap: clamp(1rem, 2.5vw, 2rem);
+    padding: clamp(0.7rem, 1.5vw, 1rem);
+    background: linear-gradient(120deg, #fff0d1, #f3dfc7);
+    border: 1px solid #e5c28e;
+    border-radius: 1.15rem;
+    box-shadow: 0 0.35rem 1rem rgba(86, 54, 29, 0.1);
+}
+
+/* Marco de la fotografía de bienvenida */
+.inicio-imagen {
+    position: relative;
+    min-height: 17rem;
+    overflow: hidden;
+    background: #20365a;
+    border: 3px solid #ffffff;
+    border-radius: 0.95rem;
+    box-shadow: 0 0.35rem 0.9rem rgba(26, 34, 49, 0.2);
+}
+
+/* Fotografía recortada con proporciones adaptables */
+body.inicio-practicas-page main.inicio-practicas .inicio-imagen img {
+    width: 100%;
+    height: 100%;
+    min-height: 17rem;
+    max-height: 25rem;
+    margin: 0;
+    object-fit: cover;
+    border-radius: 0;
+    transition: transform 450ms ease;
+}
+
+/* Acercamiento suave de la imagen al pasar el puntero */
+.inicio-imagen:hover img {
+    transform: scale(1.035);
+}
+
+/* Etiqueta sobre la fotografía */
+.inicio-imagen-etiqueta {
+    position: absolute;
+    right: 0.8rem;
+    bottom: 0.8rem;
+    padding: 0.35rem 0.75rem;
+    color: #ffffff;
+    background: rgba(20, 35, 58, 0.88);
+    border: 1px solid rgba(255, 226, 161, 0.7);
+    border-radius: 2rem;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+}
+
+/* Columna de presentación de la página */
+.inicio-presentacion {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding: clamp(0.5rem, 1.8vw, 1.35rem);
+    text-align: left;
+}
+
+/* Texto pequeño sobre el título de bienvenida */
+.inicio-ceja {
+    margin: 0 0 0.4rem;
+    color: #a64b31;
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+}
+
+/* Título principal de la presentación */
+.inicio-presentacion h2 {
+    margin: 0 0 0.7rem;
+    color: #243f67;
+    font-size: clamp(1.6rem, 3vw, 2.25rem);
+    line-height: 1.17;
+}
+
+/* Texto descriptivo de la portada */
+.inicio-presentacion > p:not(.inicio-ceja) {
+    max-width: 34rem;
+    margin: 0 0 1.1rem;
+    color: #5b6270;
+    font-size: 1rem;
+}
+
+/* Botón principal hacia el restaurante */
+.inicio-boton {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.65rem 1rem;
+    color: #ffffff;
+    background: linear-gradient(110deg, #315c91, #4a78ad);
+    border: 1px solid #274c7a;
+    border-radius: 2rem;
+    box-shadow: 0 0.25rem 0.6rem rgba(35, 66, 107, 0.2);
+    font-weight: 700;
+    text-decoration: none;
+    transition: transform 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
+}
+
+/* Realce del botón al pasar el puntero */
+.inicio-boton:hover {
+    color: #ffffff;
+    background: linear-gradient(110deg, #203f68, #315c91);
+    box-shadow: 0 0.4rem 0.8rem rgba(35, 66, 107, 0.28);
+    text-decoration: none;
+    transform: translateY(-2px);
+}
+
+/* Etiquetas técnicas decorativas */
+.inicio-detalles {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-top: 1.15rem;
+}
+
+/* Estilo de cada etiqueta técnica */
+.inicio-detalles span {
+    padding: 0.22rem 0.65rem;
+    color: #31527c;
+    background: #e4edf8;
+    border: 1px solid #c5d5e9;
+    border-radius: 2rem;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+}
+
+/* Zona de accesos rápidos bajo la presentación */
+.inicio-explorar {
+    margin-top: 1.8rem;
+    padding: clamp(1rem, 2vw, 1.4rem);
+    background: rgba(255, 255, 255, 0.82);
+    border: 1px solid #e2d0b1;
+    border-radius: 1.1rem;
+}
+
+/* Encabezado centrado de la zona de accesos */
+.inicio-seccion-titulo {
+    margin-bottom: 0.95rem;
+    text-align: center;
+}
+
+/* Etiqueta pequeña de accesos rápidos */
+.inicio-seccion-titulo > p {
+    margin: 0;
+    color: #b04c30;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+}
+
+/* Título de los accesos rápidos */
+.inicio-seccion-titulo h2 {
+    margin: 0.2rem 0;
+    color: #243f67;
+    font-size: 1.55rem;
+}
+
+/* Descripción de los accesos */
+.inicio-seccion-titulo span {
+    color: #747987;
+    font-size: 0.9rem;
+}
+
+/* Lista de accesos en cuadrícula y con viñetas cuadradas */
+body.inicio-practicas-page main ul.inicio-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.8rem;
+    width: 100%;
+    max-width: none;
+    margin: 0.8rem 0 0;
+    padding-left: 1.2rem;
+    list-style-type: square;
+    text-align: left;
+}
+
+/* Elementos de la lista de accesos */
+.inicio-tarjetas li {
+    min-width: 0;
+    color: #b04c30;
+}
+
+/* Tarjeta como enlace completo */
+.inicio-tarjeta {
+    display: flex;
+    min-height: 5.2rem;
+    align-items: center;
+    gap: 0.65rem;
+    padding: 0.75rem;
+    color: #283d5d;
+    background: #f7f9fc;
+    border: 1px solid #d7dfeb;
+    border-left: 0.25rem solid #bd5938;
+    border-radius: 0.8rem;
+    text-decoration: none;
+    transition: background-color 180ms ease, border-color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+}
+
+/* Variar el acento de cada tarjeta */
+.inicio-tarjeta-horario {
+    border-left-color: #578b75;
+}
+
+.inicio-tarjeta-formularios {
+    border-left-color: #d29a3d;
+}
+
+/* Efecto hover de las tarjetas de acceso */
+.inicio-tarjeta:hover {
+    color: #1f385f;
+    background: #fff0d4;
+    border-color: #d9ad6a;
+    box-shadow: 0 0.3rem 0.75rem rgba(42, 63, 91, 0.12);
+    text-decoration: none;
+    transform: translateY(-3px);
+}
+
+/* Icono de cada tarjeta */
+.inicio-tarjeta-icono {
+    display: grid;
+    width: 2.6rem;
+    height: 2.6rem;
+    flex: 0 0 2.6rem;
+    place-items: center;
+    color: #ffffff;
+    background: #b64b32;
+    border-radius: 0.75rem;
+    font-size: 1.45rem;
+}
+
+/* Color alternativo del icono de horario */
+.inicio-tarjeta-horario .inicio-tarjeta-icono {
+    background: #4c8069;
+}
+
+/* Color alternativo del icono de formularios */
+.inicio-tarjeta-formularios .inicio-tarjeta-icono {
+    background: #b5812d;
+}
+
+/* Texto agrupado de la tarjeta */
+.inicio-tarjeta-texto {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 0.1rem;
+}
+
+/* Nombre de la sección */
+.inicio-tarjeta-texto strong {
+    color: #243f67;
+    font-size: 0.94rem;
+}
+
+/* Descripción corta de la sección */
+.inicio-tarjeta-texto small {
+    color: #6f7887;
+    font-size: 0.76rem;
+}
+
+/* Flecha al final de las tarjetas */
+.inicio-tarjeta-flecha {
+    color: #a94c32;
+    font-size: 1.2rem;
+}
+
+/* Despedida inferior de la página */
+.inicio-despedida {
+    margin: 1.15rem 0 0;
+    padding: 0.65rem 0.8rem;
+    color: #76543d;
+    background: #fff0d4;
+    border: 1px dashed #d4a45f;
+    border-radius: 0.75rem;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+/* Pie de la portada en azul oscuro */
+body.inicio-practicas-page footer.inicio-pie {
+    margin-top: 0;
+    padding: 1rem;
+    color: #ffffff;
+    background: #172947;
+    border-top: 0.2rem solid #d5a74e;
+}
+
+/* Distribución apilada para tabletas */
+@media (max-width: 850px) {
+    .inicio-hero {
+        grid-template-columns: 1fr;
+    }
+
+    .inicio-imagen {
+        min-height: 15rem;
+    }
+
+    body.inicio-practicas-page main.inicio-practicas .inicio-imagen img {
+        min-height: 15rem;
+        max-height: 22rem;
+    }
+
+    body.inicio-practicas-page main ul.inicio-tarjetas {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Ajustes de anchura y espaciado para móviles */
+@media (max-width: 620px) {
+    body.inicio-practicas-page main.inicio-practicas {
+        width: calc(100% - 1rem);
+        margin: 0.75rem auto;
+        padding: 0.7rem;
+    }
+
+    .inicio-presentacion {
+        padding: 0.6rem;
+    }
+}
+
+/* Accesibilidad: reducir transiciones cuando el usuario lo solicita */
+@media (prefers-reduced-motion: reduce) {
+    .inicio-nav a,
+    .inicio-imagen img,
+    .inicio-boton,
+    .inicio-tarjeta {
+        transition: none;
+    }
+}
