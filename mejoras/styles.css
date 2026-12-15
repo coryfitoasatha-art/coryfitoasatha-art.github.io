@@ -700,3 +700,9 @@ footer {
         width: 100%;
     }
 }
+
+
+/* Cursor personalizado con forma de gato para toda la web */
+* {
+    cursor: url("../cursor-gato.svg") 16 16, auto;
+}
