@@ -706,3 +706,48 @@ footer {
 * {
     cursor: url("../cursor-gato.svg") 16 16, auto;
 }
+
+
+/* =========================================================
+   FONDO ANIMADO TEMÁTICO PARA LA PÁGINA PRINCIPAL DEL RESTAURANTE
+   ========================================================= */
+
+/* Fondo chino ilustrado: farolillos, dumplings y pétalos en movimiento */
+body.restaurante-home {
+    background-color: #24120f;
+    background-image:
+        linear-gradient(rgba(25, 12, 12, 0.22), rgba(25, 12, 12, 0.22)),
+        url("../fondo-chino.svg");
+    background-size: cover, 100% auto;
+    background-position: center center, 0 0;
+    background-attachment: fixed;
+    animation: desplazamiento-fondo-chino 55s linear infinite alternate;
+}
+
+/* Movimiento lento para dar vida al fondo sin distraer */
+@keyframes desplazamiento-fondo-chino {
+    from { background-position: center center, 0 0; }
+    to { background-position: center center, -90px -35px; }
+}
+
+/* Panel principal cálido y ligeramente translúcido para mantener la lectura */
+body.restaurante-home main {
+    background-color: rgba(255, 250, 239, 0.94);
+    border: 2px solid #c58a3b;
+    box-shadow: 0 0.7rem 2rem rgba(0, 0, 0, 0.35);
+}
+
+/* Cabecera y navegación con tonos azul noche y detalles dorados */
+body.restaurante-home header,
+body.restaurante-home nav,
+body.restaurante-home footer {
+    background-color: rgba(25, 34, 52, 0.96);
+    border-color: #c58a3b;
+}
+
+/* Reducir el movimiento si el visitante lo ha indicado en su sistema */
+@media (prefers-reduced-motion: reduce) {
+    body.restaurante-home {
+        animation: none;
+    }
+}
