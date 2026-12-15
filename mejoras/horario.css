@@ -128,3 +128,162 @@
     outline: 2px solid oklch(0.30 0.08 258);
     outline-offset: -2px;
 }
+
+
+/* =========================================================
+   FONDO Y PRESENTACIÓN DEL HORARIO CLASE
+   Fondo académico en azul noche con luces y cuadrícula suave.
+   ========================================================= */
+
+/* Fondo exclusivo del horario de clase con capas de color */
+body.horario-clase-page {
+    min-height: 100vh;
+    color: #24324b;
+    background-color: #17233f;
+    background-image:
+        radial-gradient(circle at 12% 18%, rgba(91, 156, 207, 0.38), transparent 28%),
+        radial-gradient(circle at 87% 78%, rgba(173, 119, 190, 0.3), transparent 30%),
+        radial-gradient(circle at 72% 12%, rgba(246, 190, 99, 0.2), transparent 22%),
+        linear-gradient(135deg, #111b35 0%, #233d67 48%, #17233f 100%),
+        repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.035) 0, rgba(255, 255, 255, 0.035) 1px, transparent 1px, transparent 34px),
+        repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.035) 0, rgba(255, 255, 255, 0.035) 1px, transparent 1px, transparent 34px);
+    background-attachment: fixed;
+}
+
+/* Cabecera del horario con degradado azul y violeta */
+body.horario-clase-page header.horario-clase-cabecera {
+    padding: 1.4rem 1rem;
+    color: #ffffff;
+    background: linear-gradient(110deg, rgba(23, 42, 78, 0.97), rgba(54, 82, 137, 0.96), rgba(88, 75, 139, 0.94));
+    border-bottom: 0.22rem solid #e8bd70;
+    box-shadow: 0 0.35rem 1.2rem rgba(4, 12, 31, 0.25);
+}
+
+/* Icono escolar junto al título del horario */
+body.horario-clase-page .horario-clase-cabecera h1 {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+    margin: 0.25rem 0;
+    color: #ffffff;
+}
+
+/* Tamaño del icono de cabecera */
+.horario-clase-cabecera h1 .material-symbols-outlined {
+    color: #ffd98c;
+    font-size: 1.15em;
+}
+
+/* Barra de navegación del horario de clase */
+body.horario-clase-page nav.horario-clase-nav {
+    background: rgba(15, 28, 54, 0.95);
+    border-bottom: 1px solid rgba(232, 189, 112, 0.7);
+}
+
+/* Enlace de vuelta con efecto de botón */
+.horario-clase-nav a {
+    padding: 0.4rem 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 2rem;
+    transition: background-color 180ms ease, color 180ms ease, transform 180ms ease;
+}
+
+/* Resaltado de navegación al pasar el puntero */
+.horario-clase-nav a:hover {
+    color: #1b2c4b;
+    background: #f7d58c;
+    text-decoration: none;
+    transform: translateY(-2px);
+}
+
+/* Panel del horario con fondo claro y sombra suave */
+body.horario-clase-page main.horario-clase-main {
+    width: min(96%, 1180px);
+    max-width: 1180px;
+    min-height: 0;
+    margin: 2rem auto;
+    padding: clamp(1rem, 2.3vw, 1.8rem);
+    background: rgba(250, 252, 255, 0.96);
+    border: 1px solid rgba(231, 199, 144, 0.95);
+    border-top: 0.3rem solid #dcae5b;
+    border-radius: 1.2rem;
+    box-shadow: 0 1rem 2.6rem rgba(3, 10, 28, 0.38);
+}
+
+/* Título de la tabla */
+body.horario-clase-page .horario-curso caption {
+    padding: 0.75rem;
+    color: #294b7b;
+    font-size: 1.45rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+/* Tabla con borde redondeado y separación limpia */
+body.horario-clase-page table.horario-curso {
+    border: 1px solid #b8c8dd;
+    border-radius: 0.9rem;
+    box-shadow: 0 0.45rem 1.2rem rgba(27, 49, 82, 0.14);
+}
+
+/* Cabecera de días y horas en azul profundo */
+body.horario-clase-page .horario-curso thead th,
+body.horario-clase-page .horario-curso tbody th {
+    color: #ffffff;
+    background: linear-gradient(135deg, #294a79, #416da2);
+    border-color: #7894b9;
+}
+
+/* Fila del recreo con tono dorado para separarla de las asignaturas */
+body.horario-clase-page .horario-curso .recreo {
+    color: #493316;
+    background: linear-gradient(100deg, #ffe2a0, #f4c66e);
+    border-color: #e6bd70;
+    letter-spacing: 0.12em;
+}
+
+/* Última fila de fin de clase en verde azulado */
+body.horario-clase-page .horario-curso tfoot th {
+    color: #ffffff;
+    background: linear-gradient(100deg, #25635d, #3e8b78);
+    border-color: #5b9e8e;
+}
+
+/* Contorno del horario al pasar el puntero por las celdas */
+body.horario-clase-page .horario-curso tbody tr:hover td,
+body.horario-clase-page .horario-curso tbody tr:hover th {
+    filter: brightness(0.88) saturate(1.08);
+    transition: filter 180ms ease;
+}
+
+/* Pie de página coordinado con el fondo académico */
+body.horario-clase-page footer.horario-clase-pie {
+    margin-top: 0;
+    padding: 1rem;
+    color: #ffffff;
+    background: rgba(15, 28, 54, 0.96);
+    border-top: 0.2rem solid #dcae5b;
+}
+
+/* Ajustes de fondo y panel en pantallas pequeñas */
+@media (max-width: 800px) {
+    body.horario-clase-page {
+        background-attachment: scroll;
+    }
+
+    body.horario-clase-page main.horario-clase-main {
+        width: calc(100% - 1rem);
+        margin: 0.75rem auto;
+        padding: 0.8rem;
+    }
+}
+
+/* Accesibilidad: reducir transiciones si el sistema lo solicita */
+@media (prefers-reduced-motion: reduce) {
+    .horario-clase-nav a,
+    .horario-curso tbody tr:hover td,
+    .horario-curso tbody tr:hover th {
+        transition: none;
+    }
+}
