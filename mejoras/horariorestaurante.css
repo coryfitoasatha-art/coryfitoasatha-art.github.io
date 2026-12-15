@@ -594,3 +594,102 @@ body.horario-restaurante-page footer.horario-pie {
         transition: none;
     }
 }
+
+
+/* =========================================================
+   AJUSTE DE COLOR DEL HORARIO: TONOS MÁS VIVOS Y ALEGRES
+   ========================================================= */
+
+/* Tarjeta principal con un tono cálido más luminoso */
+body.horario-restaurante-page main.horario-main {
+    background: linear-gradient(145deg, rgba(255, 247, 220, 0.98), rgba(255, 222, 190, 0.97));
+    border-color: #e69b39;
+}
+
+/* Zona de bienvenida en tonos coral y melocotón */
+.horario-intro {
+    background: linear-gradient(110deg, #ffe2a8, #ffc8a8 58%, #ffd1c2);
+    border: 2px solid #f0ad5b;
+    box-shadow: inset 0 0.2rem 0.5rem rgba(255, 255, 255, 0.55);
+}
+
+/* Tarjeta de la tabla */
+.horario-tarjeta {
+    background: linear-gradient(150deg, #fffdf7, #fff0d9);
+    border: 2px solid #efbd70;
+    box-shadow: 0 0.55rem 1.2rem rgba(133, 69, 31, 0.14);
+}
+
+/* Cabecera de la tabla con un degradado más saturado */
+.horario-tabla thead th {
+    color: #fffaf0;
+    background: linear-gradient(135deg, #b92f28, #e34f32 55%, #ef8740);
+    border-color: rgba(255, 239, 211, 0.45);
+    text-shadow: 0 1px 1px rgba(80, 20, 12, 0.25);
+}
+
+/* Diferenciar ligeramente los días alternos */
+.horario-tabla thead th:nth-child(even) {
+    background: linear-gradient(135deg, #d34b32, #ed7540);
+}
+
+/* Cabecera del turno */
+.horario-tabla tbody th {
+    color: #682b1f;
+    background: linear-gradient(145deg, #ffd36d, #ffae55);
+    border-color: #f0c17a;
+    font-size: 0.98rem;
+}
+
+/* Celdas de mañana en amarillo mango */
+.horario-tabla td.turno-manana {
+    color: #633b12;
+    background: linear-gradient(145deg, #fff0a8, #ffd77a);
+    border-color: #efc66c;
+    font-weight: 600;
+}
+
+/* Celdas de tarde en coral y rosa */
+.horario-tabla td.turno-tarde {
+    color: #713044;
+    background: linear-gradient(145deg, #ffd0c5, #ffb5ad);
+    border-color: #efaaa0;
+    font-weight: 600;
+}
+
+/* Realce más visible al pasar el puntero por las filas */
+.horario-tabla tbody tr:hover th,
+.horario-tabla tbody tr:hover td.turno-manana,
+.horario-tabla tbody tr:hover td.turno-tarde {
+    filter: brightness(0.91) saturate(1.12);
+}
+
+/* Celda de descanso en verde menta */
+.horario-tabla td.horario-descanso {
+    color: #174e3c;
+    background: linear-gradient(145deg, #d7f4c9, #aee4b5);
+    border-color: #9acb9f;
+    box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.45);
+}
+
+/* Fila de festivos en granate con más contraste */
+.horario-tabla tfoot th,
+.horario-tabla tfoot td {
+    color: #fff9e8;
+    background: linear-gradient(110deg, #74252b, #a83237 55%, #c24a3b);
+    border-color: #d1775a;
+}
+
+/* Acento alrededor de la tabla */
+.horario-tabla-scroll {
+    border: 2px solid #e8ad61;
+    box-shadow: 0 0.35rem 0.9rem rgba(112, 59, 29, 0.12);
+}
+
+/* Conservar contraste y quitar la elevación en usuarios que reducen movimiento */
+@media (prefers-reduced-motion: reduce) {
+    .horario-tabla tbody tr:hover th,
+    .horario-tabla tbody tr:hover td {
+        transition: none;
+    }
+}
