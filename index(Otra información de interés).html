@@ -21,31 +21,16 @@
         <form class="form-inscripcion">
             <fieldset class="inscripcion-personales">
                 <legend>Datos Personales</legend>
-                Nombre:<br>
-                <input type="text" name="nombre"><br>
-                Apellidos:<br>
-                <input type="text" name="apellidos"><br>
-                DNI:<br>
-                <input type="text" name="dni"><br>
-                Localidad de Nacimiento:<br>
-                <input type="text" name="localidad"><br>
-                Provincia:<br>
-                <select name="provincia">
-                    <option>Almería</option>
-                    <option>Cádiz</option>
-                    <option selected>Córdoba</option>
-                    <option>Granada</option>
-                    <option>Huelva</option>
-                    <option>Jaén</option>
-                    <option>Málaga</option>
-                    <option>Sevilla</option>
-                </select><br>
-                Fecha de Nacimiento:<br>
-                <input type="date" name="fecha_nacimiento"><br>
-                Dirección:<br>
-                <input type="text" name="direccion" size="40"><br>
-                Código Postal:<br>
-                <input type="text" name="codigo_postal">
+                <div><label for="ins-nombre">Nombre:</label><input id="ins-nombre" type="text" name="nombre"></div>
+                <div><label for="ins-apellidos">Apellidos:</label><input id="ins-apellidos" type="text" name="apellidos"></div>
+                <div><label for="ins-dni">DNI</label><input id="ins-dni" type="text" name="dni"></div>
+                <div><label for="ins-localidad">Localidad de Nacimiento</label><input id="ins-localidad" type="text" name="localidad"></div>
+                <div><label for="ins-provincia">Provincia:</label><select id="ins-provincia" name="provincia">
+                    <option>Almería</option><option>Cádiz</option><option selected>Huelva</option><option>Córdoba</option><option>Granada</option><option>Jaén</option><option>Málaga</option><option>Sevilla</option>
+                </select></div>
+                <div><label for="ins-fecha">Fecha de Nacimiento</label><input id="ins-fecha" type="date" name="fecha_nacimiento"></div>
+                <div class="campo-direccion"><label for="ins-direccion">Dirección</label><input id="ins-direccion" type="text" name="direccion"></div>
+                <div><label for="ins-cp">Código Postal:</label><input id="ins-cp" type="text" name="codigo_postal"></div>
             </fieldset>
 
             <fieldset class="inscripcion-acceso">
@@ -81,32 +66,14 @@
         <form class="form-club">
             <fieldset class="club-personales">
                 <legend>Datos personales</legend>
-                Nombre:<br>
-                <input type="text" name="nombre" size="40"><br>
-                Domicilio:<br>
-                <input type="text" name="domicilio" size="40"><br>
-                País de origen:<br>
-                <select name="pais">
-                    <option selected>España</option>
-                    <option>Portugal</option>
-                    <option>Francia</option>
-                    <option>Italia</option>
-                    <option>Otro</option>
-                </select><br>
-                Fecha de nacimiento:<br>
-                <input type="date" name="fecha_nacimiento"><br>
-                Correo electrónico:<br>
-                <input type="email" name="email"><br>
-                Teléfono:<br>
-                <input type="text" name="telefono"><br>
-                Estado civil:<br>
-                <input type="radio" name="estado_civil" value="soltero"> Solter@
-                <input type="radio" name="estado_civil" value="casado" checked> Casad@
-                <input type="radio" name="estado_civil" value="separado"> Separad@
-                <input type="radio" name="estado_civil" value="viudo"> Viud@<br>
-                Sexo:<br>
-                <input type="radio" name="sexo" value="hombre"> Hombre
-                <input type="radio" name="sexo" value="mujer"> Mujer
+                <div class="club-fila"><label for="club-nombre">Nombre:</label><input id="club-nombre" type="text" name="nombre"></div>
+                <div class="club-fila"><label for="club-domicilio">Domicilio:</label><input id="club-domicilio" type="text" name="domicilio" placeholder="<calle, numero y localidad>"></div>
+                <div class="club-fila"><label for="club-pais">País de origen:</label><select id="club-pais" name="pais"><option selected>España</option><option>Portugal</option><option>Francia</option><option>Italia</option><option>Otro</option></select></div>
+                <div class="club-fila"><label for="club-fecha">Fecha de nacimiento:</label><input id="club-fecha" type="date" name="fecha_nacimiento"></div>
+                <div class="club-fila"><label for="club-email">Correo electrónico:</label><input id="club-email" type="email" name="email"></div>
+                <div class="club-fila"><label for="club-telefono">Teléfono:</label><input id="club-telefono" type="tel" name="telefono"></div>
+                <div class="club-fila"><span class="club-etiqueta">Estado civil:</span><span class="club-opciones"><label><input type="radio" name="estado_civil" value="soltero"> Solter@</label><label><input type="radio" name="estado_civil" value="casado" checked> Casad@</label><label><input type="radio" name="estado_civil" value="separado"> Separad@</label><label><input type="radio" name="estado_civil" value="viudo"> Viud@</label></span></div>
+                <div class="club-fila"><span class="club-etiqueta">Sexo:</span><span class="club-opciones"><label><input type="radio" name="sexo" value="hombre"> Hombre</label><label><input type="radio" name="sexo" value="mujer"> Mujer</label></span></div>
             </fieldset>
 
             <fieldset class="club-intereses">
