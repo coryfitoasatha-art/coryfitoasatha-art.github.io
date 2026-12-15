@@ -2,37 +2,99 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <link rel="stylesheet" type="text/css" href="mejoras/styles.css"/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Cristina Corina Tanasie">
-    <meta name="description" content="Página principal de las prácticas de desarrollo web con acceso al restaurante Zhu">
-    <meta name="keywords" content="prácticas, desarrollo web, html, restaurante, página principal">
-    <title>Página principal</title>
+    <meta name="description" content="Página principal de las prácticas de desarrollo web con acceso al Restaurante Zhu, al horario de clase y a los formularios">
+    <meta name="keywords" content="prácticas, desarrollo web, restaurante, horario de clase, formularios">
+    <link rel="stylesheet" type="text/css" href="mejoras/styles.css">
+    <title>Prácticas de desarrollo web</title>
     <link rel="icon" type="image/x-icon" href="restaurante/img/favicon.ico">
 </head>
-<body class="general-page">
-    <header>
-        <h1>Prácticas de desarrollo Web</h1>
+<body class="general-page inicio-practicas-page">
+    <header class="inicio-cabecera">
+        <p class="inicio-sobrelinea"><span class="material-symbols-outlined" aria-hidden="true">laptop_mac</span> PORTAFOLIO DE AULA</p>
+        <h1>Prácticas de desarrollo web</h1>
         <h2 id="nombre">Cristina Corina Tanasie</h2>
     </header>
-    <nav>
-        <a href="restaurante/pdf/index.html">Restaurante</a>
-        <a href="horario_clase.html">Horario Clase</a>
-        <a href="index(Otra información de interés).html">Formularios</a>
 
-        </nav>
-    <main>
-        <img src="restaurante/img/restaurante.png"
-             alt="Fotografía del restaurante"
-             width="600"
-             height="400">
+    <nav class="inicio-nav" aria-label="Navegación principal">
+        <a href="restaurante/pdf/index.html"><span class="material-symbols-outlined" aria-hidden="true">restaurant</span> Restaurante</a>
+        <a href="horario_clase.html"><span class="material-symbols-outlined" aria-hidden="true">calendar_month</span> Horario Clase</a>
+        <a href="index(Otra información de interés).html"><span class="material-symbols-outlined" aria-hidden="true">assignment</span> Formularios</a>
+    </nav>
 
-            <p>
-                Bienvenido a mi página de prácticas.
-                Desde el menú puedes acceder al restaurante
-                Zhu y ver sus recetas.
-            </p>
+    <main class="inicio-practicas">
+        <section class="inicio-hero" aria-labelledby="inicio-titulo">
+            <div class="inicio-imagen">
+                <img src="restaurante/img/restaurante.png"
+                     alt="Entrada del Restaurante Zhu decorada con farolillos chinos"
+                     width="600"
+                     height="400">
+                <span class="inicio-imagen-etiqueta">PROYECTO DE DESARROLLO WEB</span>
+            </div>
+
+            <div class="inicio-presentacion">
+                <p class="inicio-ceja">¡HOLA, BIENVENIDO!</p>
+                <h2 id="inicio-titulo">Un espacio para mis prácticas</h2>
+                <p>En esta página reúno los ejercicios y proyectos que he desarrollado durante el curso. Puedes visitar el Restaurante Zhu, consultar mi horario de clase o acceder a los formularios.</p>
+                <a class="inicio-boton" href="restaurante/pdf/index.html">
+                    Entrar al restaurante
+                    <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                </a>
+                <div class="inicio-detalles" aria-hidden="true">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>DISEÑO WEB</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="inicio-explorar" id="mis-practicas" aria-labelledby="inicio-explorar-titulo">
+            <div class="inicio-seccion-titulo">
+                <p>ACCESO RÁPIDO</p>
+                <h2 id="inicio-explorar-titulo">Explora mis trabajos</h2>
+                <span>Selecciona una sección para continuar.</span>
+            </div>
+
+            <ul class="inicio-tarjetas">
+                <li>
+                    <a href="restaurante/pdf/index.html" class="inicio-tarjeta inicio-tarjeta-restaurante">
+                        <span class="inicio-tarjeta-icono material-symbols-outlined" aria-hidden="true">ramen_dining</span>
+                        <span class="inicio-tarjeta-texto">
+                            <strong>Restaurante Zhu</strong>
+                            <small>Recetas, reservas y contacto</small>
+                        </span>
+                        <span class="material-symbols-outlined inicio-tarjeta-flecha" aria-hidden="true">arrow_forward</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="horario_clase.html" class="inicio-tarjeta inicio-tarjeta-horario">
+                        <span class="inicio-tarjeta-icono material-symbols-outlined" aria-hidden="true">calendar_month</span>
+                        <span class="inicio-tarjeta-texto">
+                            <strong>Horario Clase</strong>
+                            <small>Consulta las asignaturas de la semana</small>
+                        </span>
+                        <span class="material-symbols-outlined inicio-tarjeta-flecha" aria-hidden="true">arrow_forward</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="index(Otra información de interés).html" class="inicio-tarjeta inicio-tarjeta-formularios">
+                        <span class="inicio-tarjeta-icono material-symbols-outlined" aria-hidden="true">article</span>
+                        <span class="inicio-tarjeta-texto">
+                            <strong>Formularios</strong>
+                            <small>Inscripción y cuestionario</small>
+                        </span>
+                        <span class="material-symbols-outlined inicio-tarjeta-flecha" aria-hidden="true">arrow_forward</span>
+                    </a>
+                </li>
+            </ul>
+        </section>
+
+        <p class="inicio-despedida"><span aria-hidden="true">✦</span> Gracias por visitar mi página de prácticas. <span aria-hidden="true">✦</span></p>
     </main>
-    <footer>© 2026</footer>
+
+    <footer class="inicio-pie">
+        <p>© 2026 · Prácticas de desarrollo web</p>
+    </footer>
 </body>
 </html>
