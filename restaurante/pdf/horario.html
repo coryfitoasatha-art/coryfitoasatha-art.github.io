@@ -2,66 +2,121 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <link rel="stylesheet" type="text/css" href="../../mejoras/styles.css"/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Cristina Corina Tanasie">
     <meta name="description" content="Horario de apertura del restaurante Zhu, con servicio de mañana y tarde y día de descanso del personal">
     <meta name="keywords" content="horario, restaurante, Zhu, mañana, tarde, descanso del personal">
-    <link rel="stylesheet" type="text/css" href="../../mejoras/horariorestaurante.css"/>
-    <title>Horario del restaurante</title>
-    <link rel="icon" type="image/x-icon" href="../img/favicon.ico">  
+    <link rel="stylesheet" type="text/css" href="../../mejoras/styles.css">
+    <link rel="stylesheet" type="text/css" href="../../mejoras/horariorestaurante.css">
+    <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
+    <title>Horario del restaurante Zhu</title>
 </head>
-<body class="general-page">
-    <header class="barra">
-        <h1>Horario del Restaurante</h1>
+<body class="general-page horario-restaurante-page">
+    <header class="barra horario-cabecera">
+        <div class="horario-cabecera-contenido">
+            <span class="horario-etiqueta"><span aria-hidden="true">🥢</span> RESTAURANTE ZHU</span>
+            <h1>Horario del Restaurante</h1>
+            <p>Ven a disfrutar de nuestros sabores orientales</p>
+        </div>
     </header>
-    <nav>
-        <a href="index.html">Volver al menú</a>
+
+    <nav class="horario-navegacion">
+        <a href="index.html"><span aria-hidden="true">←</span> Volver al menú</a>
     </nav>
-    <main>
-        <table>
-            <caption>Horario Restaurante Zhu</caption>
-            <thead>
-                <tr>
-                    <th>Turno</th>
-                    <th>Lunes</th>
-                    <th>Martes</th>
-                    <th>Miércoles</th>
-                    <th>Jueves</th>
-                    <th>Viernes</th>
-                    <th>Sábado</th>
-                    <th>Domingo</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <th>Mañana</th>
-                    <td>12:30 - 16:30</td>
-                    <td>12:30 - 16:30</td>
-                    <td rowspan="2">Cerrado<br>(descanso del personal)</td>
-                    <td>12:30 - 16:30</td>
-                    <td>12:30 - 16:30</td>
-                    <td>12:30 - 16:30</td>
-                    <td>12:30 - 16:30</td>
-                </tr>
-                <tr>
-                    <th>Tarde</th>
-                    <td>20:30 - 00:00</td>
-                    <td>20:30 - 00:00</td>
-                    <td>20:30 - 00:00</td>
-                    <td>20:30 - 00:00</td>
-                    <td>20:30 - 00:00</td>
-                    <td>20:30 - 00:00</td>
-                </tr>
-            </tbody>
-            <tfoot>
-                <tr>
-                    <th>Festivos</th>
-                    <td colspan="7">CERRADO</td>
-                </tr>
-            </tfoot>
-        </table>
+
+    <main class="horario-main">
+        <section class="horario-intro" aria-labelledby="horario-bienvenida">
+            <div class="horario-intro-texto">
+                <p class="horario-ceja">PLANIFICA TU VISITA</p>
+                <h2 id="horario-bienvenida">¡Te esperamos con la mesa preparada!</h2>
+                <p>Consulta nuestros turnos y elige el mejor momento para venir a disfrutar.</p>
+            </div>
+            <div class="horario-stickers" aria-hidden="true">
+                <span class="horario-sticker sticker-dumpling">🥟</span>
+                <span class="horario-sticker sticker-noodles">🍜</span>
+                <span class="horario-sticker sticker-sushi">🍣</span>
+                <span class="horario-sticker sticker-shrimp">🍤</span>
+            </div>
+        </section>
+
+        <section class="horario-tarjeta" aria-label="Tabla de horarios del restaurante">
+            <div class="horario-tarjeta-cabecera">
+                <span class="horario-tarjeta-icono" aria-hidden="true">🕒</span>
+                <div>
+                    <h2>Nuestros horarios</h2>
+                    <p>De lunes a domingo, excepto el día de descanso y los festivos.</p>
+                </div>
+                <span class="horario-sello" aria-hidden="true">好吃<br>¡Delicioso!</span>
+            </div>
+
+            <div class="horario-tabla-scroll">
+                <table class="horario-tabla">
+                    <caption>Horario de apertura · Restaurante Zhu</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Turno</th>
+                            <th scope="col">Lunes</th>
+                            <th scope="col">Martes</th>
+                            <th scope="col">Miércoles</th>
+                            <th scope="col">Jueves</th>
+                            <th scope="col">Viernes</th>
+                            <th scope="col">Sábado</th>
+                            <th scope="col">Domingo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">☀️ Mañana</th>
+                            <td class="turno-manana">12:30 - 16:30</td>
+                            <td class="turno-manana">12:30 - 16:30</td>
+                            <td rowspan="2" class="horario-descanso">
+                                <span aria-hidden="true">🌿</span>
+                                <strong>Cerrado</strong>
+                                <small>Descanso del personal</small>
+                            </td>
+                            <td class="turno-manana">12:30 - 16:30</td>
+                            <td class="turno-manana">12:30 - 16:30</td>
+                            <td class="turno-manana">12:30 - 16:30</td>
+                            <td class="turno-manana">12:30 - 16:30</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">🌙 Tarde</th>
+                            <td class="turno-tarde">20:30 - 00:00</td>
+                            <td class="turno-tarde">20:30 - 00:00</td>
+                            <td class="turno-tarde">20:30 - 00:00</td>
+                            <td class="turno-tarde">20:30 - 00:00</td>
+                            <td class="turno-tarde">20:30 - 00:00</td>
+                            <td class="turno-tarde">20:30 - 00:00</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <th scope="row">🎉 Festivos</th>
+                            <td colspan="7" class="horario-festivos">CERRADO</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+
+            <div class="horario-leyenda" aria-label="Leyenda de turnos">
+                <span><i class="leyenda-manana"></i> Servicio de mediodía</span>
+                <span><i class="leyenda-tarde"></i> Servicio de noche</span>
+                <span><i class="leyenda-cerrado"></i> Día cerrado</span>
+            </div>
+        </section>
+
+        <aside class="horario-mensaje">
+            <span class="horario-mensaje-emoji" aria-hidden="true">🥡</span>
+            <div>
+                <strong>¡Será un placer recibirte!</strong>
+                <p>Recuerda que el restaurante permanece cerrado los miércoles y los días festivos.</p>
+            </div>
+            <span class="horario-mensaje-decoracion" aria-hidden="true">🥢 🍤 🥠</span>
+        </aside>
     </main>
-    <footer class="barra">© 2026</footer>
+
+    <footer class="barra horario-pie">
+        <p>© 2026 · Restaurante Zhu · ¡Gracias por tu visita!</p>
+    </footer>
 </body>
 </html>
