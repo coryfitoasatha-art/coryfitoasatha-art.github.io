@@ -254,3 +254,324 @@ footer {
         margin: 0.3em;
     }
 }
+
+
+/* =========================================================
+   FORMULARIOS DE CLASE: HOJA DE INSCRIPCIÓN Y CLUB
+   ========================================================= */
+
+/* Contenedor que agrupa los dos modelos de formulario */
+.formularios-practica {
+    max-width: 1050px;
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    text-align: left;
+}
+
+/* Título de la hoja de inscripción */
+.titulo-inscripcion {
+    margin: 0 auto 1rem;
+    color: #222222;
+    text-align: center;
+    font-size: 1.65rem;
+    line-height: 1.5;
+    font-weight: 700;
+}
+
+/* Formulario de inscripción con apariencia clásica */
+.form-inscripcion {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto 2rem;
+    padding: 0.25rem 0.5rem 1rem;
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    text-align: left;
+}
+
+/* Datos personales en gris, como en la ficha de referencia */
+.form-inscripcion .inscripcion-personales {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.35rem 0.6rem;
+    padding: 1rem;
+    margin-bottom: 0.55rem;
+    background-color: #bdbdbd;
+    border: 1px solid #888888;
+}
+
+/* Leyendas de la hoja de inscripción */
+.form-inscripcion legend {
+    padding: 0 0.25rem;
+    background-color: #ffffff;
+    border: 1px solid #777777;
+    color: #222222;
+    font-family: Georgia, serif;
+    font-weight: 400;
+}
+
+/* Etiquetas y campos de datos personales */
+.form-inscripcion .inscripcion-personales label {
+    display: block;
+    margin: 0.15rem 0;
+    color: #222222;
+    font-family: Georgia, serif;
+    font-weight: 400;
+}
+
+.form-inscripcion .inscripcion-personales input,
+.form-inscripcion .inscripcion-personales select {
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: 0.25rem;
+    background: #ffffff;
+    border: 1px solid #cccccc;
+    border-radius: 0;
+    font: 0.9rem Arial, sans-serif;
+}
+
+/* Forma de acceso en tono naranja claro */
+.form-inscripcion .inscripcion-acceso {
+    margin-bottom: 0.55rem;
+    padding: 1.4rem 1.5rem;
+    background-color: #f4c49f;
+    border: 1px solid #d5a77f;
+}
+
+/* Opciones de acceso alineadas como en el ejemplo */
+.form-inscripcion .inscripcion-acceso label {
+    display: inline;
+    margin: 0.2rem 0.45rem 0.2rem 0;
+    font-family: Georgia, serif;
+    font-weight: 400;
+}
+
+.form-inscripcion .inscripcion-acceso input[type="radio"] {
+    display: inline-block;
+    width: auto;
+    margin: 0.2rem 0.25rem 0.2rem 1rem;
+}
+
+/* Documentos adjuntados en tono granate suave */
+.form-inscripcion .inscripcion-documentos {
+    padding: 0.9rem 1rem;
+    background-color: #b77f82;
+    border: 1px solid #98666a;
+}
+
+.form-inscripcion .inscripcion-documentos label {
+    display: inline-block;
+    margin: 0.25rem 0.8rem 0.25rem 0;
+    font-family: Georgia, serif;
+    font-weight: 400;
+}
+
+.form-inscripcion .inscripcion-documentos input[type="checkbox"] {
+    display: inline-block;
+    width: auto;
+    margin: 0.25rem;
+}
+
+/* Botones centrados bajo la hoja de inscripción */
+.form-inscripcion > input[type="submit"],
+.form-inscripcion > input[type="reset"] {
+    display: inline-block;
+    margin: 1rem 0.25rem 0;
+    padding: 0.45rem 0.8rem;
+    color: #222222;
+    background: linear-gradient(#ffffff, #e5e5e5);
+    border: 1px solid #aaaaaa;
+    border-radius: 0.15rem;
+    font: 1rem Arial, sans-serif;
+    font-weight: 400;
+}
+
+/* Título del cuestionario del club */
+.titulo-club {
+    margin: 2rem auto 1rem;
+    color: #735b32;
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 1.4rem;
+    font-style: italic;
+    font-weight: 700;
+    text-shadow: 0.08rem 0.08rem 0.12rem #d9c18e;
+}
+
+/* Formulario del club con dos paneles dorados */
+.form-club {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto 1.5rem;
+    padding: 0.5rem;
+    background: transparent;
+    border: 0;
+    text-align: left;
+}
+
+/* Paneles de datos e intereses con tonos dorados */
+.form-club fieldset {
+    position: relative;
+    margin: 0 0 1rem;
+    padding: 1.5rem 1.2rem;
+    border: 0;
+    border-radius: 1.5rem 0.4rem 1.5rem 0.4rem;
+    background: linear-gradient(110deg, #c99d4c, #e6b95e);
+    box-shadow: 0.45rem 0.55rem 0.8rem rgba(151, 111, 38, 0.35);
+}
+
+/* Títulos de cada panel dorado */
+.form-club legend {
+    display: block;
+    width: 100%;
+    padding: 0 0.3rem 0.4rem;
+    color: #60491f;
+    background: transparent;
+    border: 0;
+    text-align: right;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-weight: 400;
+}
+
+/* Etiquetas del panel de datos personales */
+.form-club .club-personales label {
+    display: inline-block;
+    width: 24%;
+    margin: 0.25rem 0;
+    color: #30230f;
+    text-align: right;
+    font-family: Georgia, serif;
+    font-weight: 700;
+}
+
+/* Campos personales en el estilo de la imagen de ejemplo */
+.form-club .club-personales input:not([type="radio"]),
+.form-club .club-personales select {
+    display: inline-block;
+    width: 68%;
+    margin: 0.2rem 0;
+    padding: 0.25rem 0.4rem;
+    border: 1px solid #c9b88e;
+    border-radius: 0;
+    background: #ffffff;
+    font: 0.9rem Arial, sans-serif;
+}
+
+/* Radios del panel personal */
+.form-club .club-personales input[type="radio"] {
+    display: inline-block;
+    width: auto;
+    margin: 0.25rem 0.2rem 0.25rem 0.5rem;
+}
+
+/* Etiquetas de estado civil y sexo en línea */
+.form-club .club-personales {
+    line-height: 1.55;
+}
+
+/* Panel de intereses */
+.form-club .club-intereses {
+    padding: 1.2rem;
+    background: linear-gradient(110deg, #f3bd59, #ffc96e);
+}
+
+/* Texto destacado en el panel de intereses */
+.form-club .club-intereses b {
+    color: #30230f;
+    font-family: Georgia, serif;
+}
+
+/* Selector múltiple a la derecha del texto */
+.form-club .club-intereses select[multiple] {
+    display: inline-block;
+    width: 8rem;
+    height: 5.5rem;
+    margin: 0.3rem 0 0.8rem 0.5rem;
+    padding: 0.2rem;
+    vertical-align: middle;
+    border: 1px solid #b99a61;
+    border-radius: 0;
+    background: #ffffff;
+}
+
+/* Casillas de actividades favoritas */
+.form-club .club-intereses input[type="checkbox"] {
+    display: inline-block;
+    width: auto;
+    margin: 0.65rem 0.25rem 0.65rem 0.5rem;
+}
+
+/* Área de texto amplia para explicar el motivo */
+.form-club .club-intereses textarea {
+    width: 82%;
+    min-height: 4.2rem;
+    margin: 0.3rem 0;
+    padding: 0.4rem;
+    border: 1px solid #c9a75f;
+    border-radius: 0;
+    background: #ffffff;
+}
+
+/* Campo para escribir la película favorita */
+.form-club .club-intereses input[type="text"] {
+    display: inline-block;
+    width: 12rem;
+    margin: 0.3rem 0;
+    padding: 0.3rem;
+    border: 1px solid #c9a75f;
+    border-radius: 0;
+    background: #ffffff;
+}
+
+/* Botones ovalados marrones del cuestionario */
+.form-club > input[type="submit"],
+.form-club > input[type="reset"] {
+    display: inline-block;
+    width: 40%;
+    margin: 1rem 2% 0;
+    padding: 0.75rem 1rem;
+    color: #ffffff;
+    background: #715326;
+    border: 0;
+    border-radius: 2rem;
+    font-family: Georgia, serif;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* Efecto hover de los botones del club */
+.form-club > input[type="submit"]:hover,
+.form-club > input[type="reset"]:hover {
+    background: #503a1d;
+}
+
+/* Diseño adaptable para pantallas pequeñas */
+@media (max-width: 700px) {
+    .formularios-practica {
+        padding: 0.6rem;
+    }
+
+    .form-inscripcion .inscripcion-personales {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .form-club .club-personales label {
+        width: 100%;
+        text-align: left;
+    }
+
+    .form-club .club-personales input:not([type="radio"]),
+    .form-club .club-personales select {
+        width: 100%;
+    }
+
+    .form-club > input[type="submit"],
+    .form-club > input[type="reset"] {
+        width: 44%;
+        margin: 0.6rem 2%;
+    }
+}
