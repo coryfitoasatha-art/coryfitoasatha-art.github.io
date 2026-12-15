@@ -1,52 +1,55 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
     <meta charset="UTF-8">
-    <link rel="stylesheet" type="text/css" href="../../mejoras/styles.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Cristina Corina Tanasie">
-    <meta name="description" content="Formulario para realizar una reseña de un plato del restaurante">
+    <meta name="description" content="Formulario para realizar una reseña de un plato del Restaurante Zhu">
     <meta name="keywords" content="restaurante, reseña, plato, opinión, formulario">
-    <title>Reseña de un plato</title>
-    <link rel="icon" type="image/x-icon" href="../img/favicon.ico">  
+    <link rel="stylesheet" type="text/css" href="../../mejoras/styles.css?v=20261216-restaurante">
+    <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
+    <title>Reseña de un plato | Restaurante Zhu</title>
 </head>
-<body class="general-page">
-    <header class="barra"><h1>Reseña de un plato</h1></header>
-    <nav><a href="../pdf/index.html">Volver al Restaurante</a></nav>
-    <main>
-
-    <form action="#" method="post">
-
-        <!-- Desplegable con los platos disponibles -->
-        <label for="plato">Seleccione el plato:</label>
-        <br>
-        <select id="plato" name="plato" required>
-            <option value="plato1">Plato 1: Arroz Frito</option>
-            <option value="plato2">Plato 2: Pollo Agridulce</option>
-            <option value="plato3">Plato 3: Tallarines con Ternera</option>
-
-        </select>
-        <br><br>
-
-        <!-- Nombre del que realiza la reseña -->
-        <label for="nombre_autor">Nombre de quien realiza la reseña:</label>
-        <br>
-        <input id="nombre_autor" type="text" name="nombre_autor" placeholder="Su nombre" autocomplete="name" required>
-        <br><br>
-
-        <!-- Reseña del plato -->
-        <label for="resena">Reseña del plato:</label>
-        <br>
-        <textarea id="resena" name="resena" placeholder="Escriba su opinión sobre el plato..." rows="6" cols="50" required></textarea>
-        <br><br>
-
-        <!-- Botón de envío -->
-        <input type="submit" value="Enviar Reseña">
-
-    </form>
+<body class="general-page form-restaurante-page formulario-resena-page">
+    <header class="barra form-restaurante-cabecera">
+        <p class="form-restaurante-marca">🥢 RESTAURANTE ZHU</p>
+        <h1>Reseña de un plato</h1>
+        <p>Tu opinión nos ayuda a mejorar.</p>
+    </header>
+    <nav class="form-restaurante-nav" aria-label="Navegación del formulario">
+        <a href="../pdf/index.html"><span class="material-symbols-outlined" aria-hidden="true">arrow_back</span> Volver al Restaurante</a>
+    </nav>
+    <main class="form-restaurante-main">
+        <section class="form-restaurante-intro" aria-labelledby="resena-intro-titulo">
+            <span class="form-restaurante-intro-icono" aria-hidden="true">⭐</span>
+            <div><p class="form-restaurante-ceja">COMPARTE TU EXPERIENCIA</p><h2 id="resena-intro-titulo">¿Qué te ha parecido?</h2><p>Elige el plato y cuéntanos qué opinas de él.</p></div>
+            <span class="form-restaurante-deco" aria-hidden="true">🍚 🍍 🍜</span>
+        </section>
+        <form class="form-restaurante form-resena" action="#" method="post">
+            <fieldset class="form-restaurante-grupo">
+                <legend><span aria-hidden="true">🍽️</span> El plato que has probado</legend>
+                <div class="form-restaurante-grid">
+                    <div class="form-campo form-campo-ancho">
+                        <label for="plato">Seleccione el plato:</label>
+                        <select id="plato" name="plato" required>
+                            <option value="plato1">Plato 1: Arroz Frito</option>
+                            <option value="plato2">Plato 2: Pollo Agridulce</option>
+                            <option value="plato3">Plato 3: Tallarines con Ternera</option>
+                        </select>
+                    </div>
+                    <div class="form-campo form-campo-ancho">
+                        <label for="nombre_autor">Nombre de quien realiza la reseña:</label>
+                        <input id="nombre_autor" type="text" name="nombre_autor" placeholder="Su nombre" autocomplete="name" required>
+                    </div>
+                </div>
+            </fieldset>
+            <fieldset class="form-restaurante-grupo">
+                <legend><span aria-hidden="true">💬</span> Tu opinión</legend>
+                <div class="form-campo"><label for="resena">Reseña del plato:</label><textarea id="resena" name="resena" placeholder="Escriba su opinión sobre el plato..." rows="7" required></textarea></div>
+            </fieldset>
+            <div class="form-restaurante-acciones"><span>🥢 ¡Gracias por compartir tu experiencia!</span><input type="submit" value="ENVIAR RESEÑA"></div>
+        </form>
     </main>
-    <footer class="barra">© 2026</footer>
+    <footer class="barra form-restaurante-pie">© 2026 · Restaurante Zhu</footer>
 </body>
-
 </html>
