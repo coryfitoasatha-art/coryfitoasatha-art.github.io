@@ -1,62 +1,52 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
     <meta charset="UTF-8">
-    <link rel="stylesheet" type="text/css" href="../../mejoras/styles.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Cristina Corina Tanasie">
-    <meta name="description" content="Formulario de reserva de mesa para el restaurante">
+    <meta name="description" content="Formulario de reserva de mesa para el Restaurante Zhu">
     <meta name="keywords" content="restaurante, reserva, mesa, formulario, contacto">
-    <title>Haz una reserva</title>
-    <link rel="icon" type="image/x-icon" href="../img/favicon.ico">  
+    <link rel="stylesheet" type="text/css" href="../../mejoras/styles.css?v=20261216-restaurante">
+    <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
+    <title>Haz una reserva | Restaurante Zhu</title>
 </head>
-<body class="general-page">
-    <header class="barra"><h1>Haz una reserva</h1></header>
-    <nav><a href="../pdf/index.html">Volver al Restaurante</a></nav>
-    <main>
-
-    <form action="#" method="post">
-
-        <!-- Fila 1 -->
-        <label for="nombre">Nombre</label>
-        <input id="nombre" type="text" name="nombre" placeholder="Su nombre" autocomplete="name" required>
-
-        <label for="clientes">Número de clientes</label>
-        <input id="clientes" type="number" name="clientes" min="1" max="30" step="1" placeholder="Número de clientes" required>
-        <br><br>
-
-        <!-- Fila 2 -->
-        <label for="email">Correo electrónico</label>
-        <input id="email" type="email" name="email" placeholder="Su correo electrónico" autocomplete="email" required>
-
-        <label for="telefono">Teléfono</label>
-        <input id="telefono" type="tel" name="telefono" placeholder="Su teléfono" autocomplete="tel" required>
-        <br><br>
-
-        <!-- Fila 3 -->
-        <label for="fecha">Fecha de la reserva</label>
-        <input id="fecha" type="date" name="fecha" required>
-
-        <label for="hora">Hora de la reserva</label>
-        <input id="hora" type="time" name="hora" required>
-        <br><br>
-
-        <!-- Fila 4 -->
-        <label for="mensaje">Observaciones</label>
-        <input id="mensaje" type="text" name="mensaje" placeholder="Su mensaje">
-        <br><br>
-
-        <!-- Botón de envío -->
-        <input type="submit" value="SOLICITAR RESERVA">
-        <br><br>
-
-        <!-- Política de privacidad -->
-        <p><small>Si desea saber cómo protegemos sus datos, consulte nuestra <a href="#">Política de privacidad</a></small></p>
-
-    </form>
+<body class="general-page form-restaurante-page formulario-reserva-page">
+    <header class="barra form-restaurante-cabecera">
+        <p class="form-restaurante-marca">🥢 RESTAURANTE ZHU</p>
+        <h1>Haz una reserva</h1>
+        <p>Prepara tu próxima visita.</p>
+    </header>
+    <nav class="form-restaurante-nav" aria-label="Navegación del formulario">
+        <a href="../pdf/index.html"><span class="material-symbols-outlined" aria-hidden="true">arrow_back</span> Volver al Restaurante</a>
+    </nav>
+    <main class="form-restaurante-main">
+        <section class="form-restaurante-intro" aria-labelledby="reserva-intro-titulo">
+            <span class="form-restaurante-intro-icono" aria-hidden="true">🗓️</span>
+            <div><p class="form-restaurante-ceja">TU MESA TE ESTÁ ESPERANDO</p><h2 id="reserva-intro-titulo">Solicita tu reserva</h2><p>Indícanos los datos de tu visita y tus preferencias.</p></div>
+            <span class="form-restaurante-deco" aria-hidden="true">🥟 🍜</span>
+        </section>
+        <form class="form-restaurante form-reserva" action="#" method="post">
+            <fieldset class="form-restaurante-grupo">
+                <legend><span aria-hidden="true">👤</span> Datos de contacto</legend>
+                <div class="form-restaurante-grid">
+                    <div class="form-campo"><label for="nombre">Nombre</label><input id="nombre" type="text" name="nombre" placeholder="Su nombre" autocomplete="name" required></div>
+                    <div class="form-campo"><label for="clientes">Número de clientes</label><input id="clientes" type="number" name="clientes" min="1" max="30" step="1" placeholder="Número de clientes" required></div>
+                    <div class="form-campo"><label for="email">Correo electrónico</label><input id="email" type="email" name="email" placeholder="Su correo electrónico" autocomplete="email" required></div>
+                    <div class="form-campo"><label for="telefono">Teléfono</label><input id="telefono" type="tel" name="telefono" placeholder="Su teléfono" autocomplete="tel" required></div>
+                </div>
+            </fieldset>
+            <fieldset class="form-restaurante-grupo">
+                <legend><span aria-hidden="true">🕒</span> Detalles de la reserva</legend>
+                <div class="form-restaurante-grid">
+                    <div class="form-campo"><label for="fecha">Fecha de la reserva</label><input id="fecha" type="date" name="fecha" required></div>
+                    <div class="form-campo"><label for="hora">Hora de la reserva</label><input id="hora" type="time" name="hora" required></div>
+                    <div class="form-campo form-campo-ancho"><label for="mensaje">Observaciones</label><input id="mensaje" type="text" name="mensaje" placeholder="Alergias, preferencias u otras observaciones"></div>
+                </div>
+            </fieldset>
+            <div class="form-restaurante-acciones"><span>✨ Gracias por elegir Restaurante Zhu.</span><input type="submit" value="SOLICITAR RESERVA"></div>
+            <p class="form-restaurante-privacidad"><small>Si desea saber cómo protegemos sus datos, consulte nuestra <a href="#">Política de privacidad</a>.</small></p>
+        </form>
     </main>
-    <footer class="barra">© 2026</footer>
+    <footer class="barra form-restaurante-pie">© 2026 · Restaurante Zhu</footer>
 </body>
-
 </html>
