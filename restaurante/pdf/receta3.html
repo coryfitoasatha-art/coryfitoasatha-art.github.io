@@ -2,55 +2,87 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <link rel="stylesheet" type="text/css" href="../../mejoras/styles.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Cristina Corina Tanasie">
-    <meta name="description" content="pollo agridulce con ingredientes y pasos de preparación">
-    <meta name="keywords" content="pollo agridulce, pimiento, cebolla, maicena, azúcar">
-    <title>Pollo Agridulce</title>
+    <meta name="description" content="Pollo agridulce: ingredientes y pasos de preparación">
+    <meta name="keywords" content="Pollo agridulce, receta, restaurante Zhu, cocina oriental">
+    <link rel="stylesheet" type="text/css" href="../../mejoras/styles.css?v=20261216-restaurante">
     <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
+    <title>Pollo agridulce | Restaurante Zhu</title>
 </head>
-<body class="general-page">
-    <header class="barra">
-        <h1>Pollo Agridulce</h1>
+<body class="general-page receta-page receta-pollo">
+    <header class="barra receta-cabecera">
+        <p class="receta-marca">🥢 RESTAURANTE ZHU · RECETAS DE LA CASA</p>
+        <h1>🍍 Pollo agridulce</h1>
+        <p>Un plato para disfrutar y preparar paso a paso.</p>
     </header>
-    <nav>
-        <a href="index.html">Volver a la página principal</a>
+    <nav class="receta-nav" aria-label="Navegación de la receta">
+        <a href="index.html"><span class="material-symbols-outlined" aria-hidden="true">arrow_back</span> Volver al restaurante</a>
+        <a href="#ingredientes"><span class="material-symbols-outlined" aria-hidden="true">shopping_basket</span> Ingredientes</a>
+        <a href="#elaboracion"><span class="material-symbols-outlined" aria-hidden="true">restaurant</span> Elaboración</a>
     </nav>
-    <main>
-        <h2>Ingredientes</h2>
-        <ul>
-            <li>500 g de pechuga de pollo, cortada en trozos</li>
-            <li>1 pimiento rojo</li>
-            <li>1 pimiento verde</li>
-            <li>1/2 cebolla</li>
-            <li>150 g de piña en trozos</li>
-            <li>3 cucharadas de salsa de soja</li>
-            <li>4 cucharadas de kétchup</li>
-            <li>3 cucharadas de vinagre de arroz o de manzana</li>
-            <li>2 cucharadas de azúcar</li>
-            <li>1 cucharada de maicena</li>
-            <li>100 ml de agua</li>
-            <li>Aceite para cocinar</li>
-            <li>Sal al gusto</li>
-        </ul>
-
-        <img src="../img/pollo_agridulce.png" alt="Pollo Agridulce" width="600" height="400">
-
-        <h2>Elaboración</h2>
-        <ol>
-            <li>Corta el pollo en trozos pequeños y sazónalo ligeramente.</li>
-            <li>Disuelve la maicena en un poco de agua y mezcla con el pollo. Esto ayudará a que quede más jugoso y dorado.</li>
-            <li>Calienta aceite en una sartén o wok y cocina el pollo hasta que esté dorado y completamente hecho. Retira y reserva.</li>
-            <li>Saltea la cebolla y los pimientos durante 3–4 minutos.</li>
-            <li>Para la salsa, mezcla la salsa de soja, el kétchup, el vinagre, el azúcar y los 100 ml de agua.</li>
-            <li>Añade la salsa a la sartén y cocina 2–3 minutos hasta que empiece a espesar.</li>
-            <li>Incorpora la piña y el pollo. Cocina otros 3–4 minutos, removiendo para que todo quede bien cubierto.</li>
-            <li>Sirve caliente, solo o acompañado de arroz blanco.</li>
-        </ol>
-
-        <p>Descarga nuestra receta <a href="receta3.pdf" download>aquí</a></p>
+    <main class="receta-main" id="contenido-receta">
+        <section class="receta-presentacion" aria-labelledby="titulo-presentacion">
+            <div class="receta-presentacion-texto">
+                <p class="receta-ceja">🍽️ RECETA DE LA CASA</p>
+                <h2 id="titulo-presentacion">Prepara pollo agridulce en casa</h2>
+                <p>Descubre la preparación de nuestro pollo agridulce con su lista completa de ingredientes.</p>
+                <div class="receta-etiquetas" aria-hidden="true">
+                    <span>🥬 Ingredientes</span>
+                    <span>👩‍🍳 Paso a paso</span>
+                </div>
+            </div>
+            <figure class="receta-fotografia">
+                <img src="../img/pollo_agridulce.png" alt="Plato de pollo agridulce" width="600" height="400">
+                <figcaption>Pollo agridulce</figcaption>
+            </figure>
+        </section>
+        <div class="receta-columnas">
+            <section class="receta-tarjeta receta-ingredientes" id="ingredientes" aria-labelledby="titulo-ingredientes">
+                <div class="receta-titulo-tarjeta">
+                    <span class="material-symbols-outlined" aria-hidden="true">shopping_basket</span>
+                    <div><p>PREPARA TODO ANTES DE EMPEZAR</p><h2 id="titulo-ingredientes">Ingredientes</h2></div>
+                </div>
+                <ul class="receta-lista-ingredientes">
+                    <li>500 g de pechuga de pollo, cortada en trozos</li>
+                    <li>1 pimiento rojo</li>
+                    <li>1 pimiento verde</li>
+                    <li>1/2 cebolla</li>
+                    <li>150 g de piña en trozos</li>
+                    <li>3 cucharadas de salsa de soja</li>
+                    <li>4 cucharadas de kétchup</li>
+                    <li>3 cucharadas de vinagre de arroz o de manzana</li>
+                    <li>2 cucharadas de azúcar</li>
+                    <li>1 cucharada de maicena</li>
+                    <li>100 ml de agua</li>
+                    <li>Aceite para cocinar</li>
+                    <li>Sal al gusto</li>
+                </ul>
+            </section>
+            <section class="receta-tarjeta receta-elaboracion" id="elaboracion" aria-labelledby="titulo-elaboracion">
+                <div class="receta-titulo-tarjeta">
+                    <span class="material-symbols-outlined" aria-hidden="true">soup_kitchen</span>
+                    <div><p>VAMOS A COCINAR</p><h2 id="titulo-elaboracion">Elaboración</h2></div>
+                </div>
+                <ol class="receta-pasos">
+                    <li>Corta el pollo en trozos pequeños y sazónalo ligeramente.</li>
+                    <li>Disuelve la maicena en un poco de agua y mezcla con el pollo. Esto ayudará a que quede más jugoso y dorado.</li>
+                    <li>Calienta aceite en una sartén o wok y cocina el pollo hasta que esté dorado y completamente hecho. Retira y reserva.</li>
+                    <li>Saltea la cebolla y los pimientos durante 3–4 minutos.</li>
+                    <li>Para la salsa, mezcla la salsa de soja, el kétchup, el vinagre, el azúcar y los 100 ml de agua.</li>
+                    <li>Añade la salsa a la sartén y cocina 2–3 minutos hasta que empiece a espesar.</li>
+                    <li>Incorpora la piña y el pollo. Cocina otros 3–4 minutos, removiendo para que todo quede bien cubierto.</li>
+                    <li>Sirve caliente, solo o acompañado de arroz blanco.</li>
+                </ol>
+            </section>
+        </div>
+        <section class="receta-descarga" aria-label="Descargar receta">
+            <span class="material-symbols-outlined" aria-hidden="true">picture_as_pdf</span>
+            <div><strong>¿Quieres guardar esta receta?</strong><p>Descarga la versión en PDF para consultarla cuando quieras.</p></div>
+            <a href="receta3.pdf" download>Descargar PDF <span class="material-symbols-outlined" aria-hidden="true">download</span></a>
+        </section>
+        <p class="receta-volver"><a href="index.html">← Volver a todas las recetas</a></p>
     </main>
-    <footer class="barra">© 2026</footer>
+    <footer class="barra receta-pie">© 2026 · Restaurante Zhu · ¡Buen provecho!</footer>
 </body>
 </html>
