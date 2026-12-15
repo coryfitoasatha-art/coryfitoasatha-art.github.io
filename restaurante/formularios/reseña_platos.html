@@ -5,25 +5,23 @@
     <meta charset="UTF-8">
     <link rel="stylesheet" type="text/css" href="/mejoras/styles.css"/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="author" content="Cristina Corina Tnasie">
+    <meta name="author" content="Cristina Corina Tanasie">
     <meta name="description" content="Formulario para realizar una reseña de un plato del restaurante">
     <meta name="keywords" content="restaurante, reseña, plato, opinión, formulario">
     <title>Reseña de un plato</title>
     <link rel="icon" type="image/x-icon" href="../img/favicon.ico">  
 </head>
-    <nav>
-        <a href="../pdf/index.html">Volver al Restaurante</a>
-    </nav>
 <body>
-
-    <h1>Reseña de un plato</h1>
+    <header><h1>Reseña de un plato</h1></header>
+    <nav><a href="../pdf/index.html">Volver al Restaurante</a></nav>
+    <main>
 
     <form action="#" method="post">
 
         <!-- Desplegable con los 4 platos -->
-        <label>Seleccione el plato:</label>
+        <label for="plato">Seleccione el plato:</label>
         <br>
-        <select name="plato" style="width: 300px;">
+        <select id="plato" name="plato" required style="width: 300px;">
             <option value="plato1">Plato 1: Arroz Frito</option>
             <option value="plato2">Plato 2: Pollo Agridulce</option>
             <option value="plato3">Plato 3: Tallarines con Ternera</option>
@@ -32,22 +30,23 @@
         <br><br>
 
         <!-- Nombre del que realiza la reseña -->
-        <label>Nombre de quien realiza la reseña:</label>
+        <label for="nombre_autor">Nombre de quien realiza la reseña:</label>
         <br>
-        <input type="text" name="nombre_autor" placeholder="Su nombre" style="width: 300px;">
+        <input id="nombre_autor" type="text" name="nombre_autor" placeholder="Su nombre" autocomplete="name" required style="width: 300px;">
         <br><br>
 
         <!-- Reseña del plato -->
-        <label>Reseña del plato:</label>
+        <label for="resena">Reseña del plato:</label>
         <br>
-        <textarea name="resena" placeholder="Escriba su opinión sobre el plato..." rows="6" cols="50"></textarea>
+        <textarea id="resena" name="resena" placeholder="Escriba su opinión sobre el plato..." rows="6" cols="50" required></textarea>
         <br><br>
 
         <!-- Botón de envío -->
         <input type="submit" value="Enviar Reseña">
 
     </form>
-
+    </main>
+    <footer>© 2026</footer>
 </body>
 
 </html>
