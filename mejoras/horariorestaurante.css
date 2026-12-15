@@ -693,3 +693,57 @@ body.horario-restaurante-page main.horario-main {
         transition: none;
     }
 }
+
+
+/* =========================================================
+   PRIORIDAD FINAL DE COLOR PARA LAS CELDAS DEL HORARIO
+   Evita que las antiguas reglas de filas oculten los colores.
+   ========================================================= */
+
+/* Mediodía: amarillo mango intenso */
+body.horario-restaurante-page main.horario-main table.horario-tabla tbody td.turno-manana {
+    color: #5b3200;
+    background: linear-gradient(145deg, #ffe58a 0%, #ffc247 100%);
+    border-color: #e7aa3e;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* Noche: coral y rosa frambuesa */
+body.horario-restaurante-page main.horario-main table.horario-tabla tbody td.turno-tarde {
+    color: #6b1834;
+    background: linear-gradient(145deg, #ffc0c9 0%, #f47e91 100%);
+    border-color: #df7187;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* Días de la semana: cabecera roja y naranja */
+body.horario-restaurante-page main.horario-main table.horario-tabla thead th {
+    color: #ffffff;
+    background: linear-gradient(135deg, #a92329 0%, #e94d32 55%, #f28a36 100%);
+    border-color: #f3b36b;
+}
+
+/* Turnos: celdas de encabezado doradas */
+body.horario-restaurante-page main.horario-main table.horario-tabla tbody th {
+    color: #642b18;
+    background: linear-gradient(145deg, #ffd978, #ffae45);
+    border-color: #e9af57;
+}
+
+/* Descanso: verde menta con contraste */
+body.horario-restaurante-page main.horario-main table.horario-tabla tbody td.horario-descanso {
+    color: #164b37;
+    background: linear-gradient(145deg, #d6f5c5, #9fdda9);
+    border-color: #83c891;
+    white-space: normal;
+}
+
+/* Festivos: granate */
+body.horario-restaurante-page main.horario-main table.horario-tabla tfoot th,
+body.horario-restaurante-page main.horario-main table.horario-tabla tfoot td {
+    color: #fff8e9;
+    background: linear-gradient(105deg, #77232b, #b6323d 58%, #d6533d);
+    border-color: #d1775a;
+}
