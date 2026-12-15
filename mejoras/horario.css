@@ -113,3 +113,18 @@
         padding: 0.5rem 0.35rem;
     }
 }
+
+
+/* Resaltado de todas las celdas de la misma asignatura al pasar el cursor */
+.horario-curso tbody td.asignatura-activa {
+    filter: brightness(0.68) saturate(1.15);
+    outline: 2px solid oklch(0.38 0.09 258);
+    outline-offset: -2px;
+    transition: filter 0.15s ease, outline-color 0.15s ease;
+}
+
+/* Indicar visualmente qué celda del horario tiene el foco */
+.horario-curso tbody td:focus-visible {
+    outline: 2px solid oklch(0.30 0.08 258);
+    outline-offset: -2px;
+}
