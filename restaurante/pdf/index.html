@@ -2,41 +2,120 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <link rel="stylesheet" href="../../mejoras/styles.css">    
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Cristina Corina Tanasie">
-    <meta name="description" content="Pagina principal">
-    <meta name="keywords" content="html, lenguaje, lenguaje de marcado, código html, etiqueta">
-    <title>Restaurante</title>
-    <link rel="icon" type="image/x-icon" href="../img/favicon.ico">  
-
+    <meta name="description" content="Página principal del Restaurante Zhu: recetas, reservas, contacto y reseñas">
+    <meta name="keywords" content="Restaurante Zhu, recetas chinas, arroz frito, pollo agridulce, tallarines, reservas">
+    <link rel="stylesheet" type="text/css" href="../../mejoras/styles.css">
+    <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
+    <title>Restaurante Zhu | Sabores orientales</title>
 </head>
 <body class="restaurante-home">
-    <header class="barra">
-        <h1><span class="material-symbols-outlined" aria-hidden="true">restaurant</span> Restaurante Zhu</h1>
+    <header class="barra restaurante-cabecera">
+        <p class="restaurante-marca"><span class="material-symbols-outlined" aria-hidden="true">restaurant</span> RESTAURANTE ZHU</p>
+        <h1>Sabores que te hacen volver</h1>
+        <p class="restaurante-subtitulo">Un rincón de inspiración oriental para disfrutar sin prisas.</p>
     </header>
-    <nav>
+
+    <nav class="restaurante-nav" aria-label="Navegación principal">
         <a href="../../index.html">Volver a la página principal</a>
-        <a href="horario.html">Horario</a>
+        <a href="horario.html"><span class="material-symbols-outlined" aria-hidden="true">schedule</span> Horario</a>
     </nav>
-    <main>
-        <img src="../img/restaurante.png" alt="Foto del restaurante" width="600" height="400">
-        <h2>Nuestro menú de recetas</h2>
-        <ul>
-            <li><a href="receta1.html">Arroz Frito</a></li>
-            <li><a href="receta3.html">Pollo Agridulce</a></li>
-            <li><a href="receta4.html">Tallarines Con Ternera</a></li>
 
-        </ul>
-                <h2>Reservas, Contáctanos, Reseñas Platos</h2>
+    <main class="restaurante-contenido">
+        <section class="restaurante-portada" aria-labelledby="titulo-portada">
+            <div class="restaurante-portada-foto">
+                <img src="../img/restaurante.png" alt="Entrada iluminada del Restaurante Zhu, decorada con farolillos chinos">
+            </div>
+            <div class="restaurante-portada-texto">
+                <p class="restaurante-etiqueta">🥢 AUTÉNTICO SABOR ORIENTAL</p>
+                <h2 id="titulo-portada">Bienvenido a Restaurante Zhu</h2>
+                <p>Descubre nuestras recetas, prepara tu próxima visita y comparte con nosotros tu experiencia.</p>
+                <a class="restaurante-boton" href="#menu-recetas">
+                    Explorar nuestras recetas
+                    <span class="material-symbols-outlined" aria-hidden="true">arrow_downward</span>
+                </a>
+                <div class="restaurante-decoracion" aria-hidden="true">
+                    <span>🥟</span><span>🍜</span><span>🍣</span><span>🍤</span>
+                </div>
+            </div>
+        </section>
 
-        <ul>
-            <li><a href="../formularios/reserva.html">Reserva</a></li>
-            <li><a href="../formularios/contacto.html">Contáctanos</a></li>
-            <li><a href="../formularios/reseña_platos.html">Reseñas Platos</a></li>
-            
-        </ul>
+        <div class="restaurante-paneles">
+            <section class="restaurante-bloque restaurante-bloque-recetas" id="menu-recetas" aria-labelledby="titulo-recetas">
+                <div class="restaurante-bloque-titulo">
+                    <span class="material-symbols-outlined restaurante-icono" aria-hidden="true">restaurant_menu</span>
+                    <div>
+                        <p class="restaurante-mini-titulo">RECIÉN SALIDO DE NUESTRA COCINA</p>
+                        <h2 id="titulo-recetas">Recetas de la casa</h2>
+                        <p>Elige un plato y descubre cómo prepararlo.</p>
+                    </div>
+                </div>
+                <ul class="restaurante-enlaces">
+                    <li>
+                        <a href="receta1.html">
+                            <span class="restaurante-plato-emoji" aria-hidden="true">🍚</span>
+                            <span class="restaurante-enlace-texto"><strong>Arroz frito</strong><small>Ver receta</small></span>
+                            <span class="material-symbols-outlined restaurante-flecha" aria-hidden="true">arrow_forward</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="receta3.html">
+                            <span class="restaurante-plato-emoji" aria-hidden="true">🍍</span>
+                            <span class="restaurante-enlace-texto"><strong>Pollo agridulce</strong><small>Ver receta</small></span>
+                            <span class="material-symbols-outlined restaurante-flecha" aria-hidden="true">arrow_forward</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="receta4.html">
+                            <span class="restaurante-plato-emoji" aria-hidden="true">🍜</span>
+                            <span class="restaurante-enlace-texto"><strong>Tallarines con ternera</strong><small>Ver receta</small></span>
+                            <span class="material-symbols-outlined restaurante-flecha" aria-hidden="true">arrow_forward</span>
+                        </a>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="restaurante-bloque restaurante-bloque-visita" id="opciones-visita" aria-labelledby="titulo-visita">
+                <div class="restaurante-bloque-titulo">
+                    <span class="material-symbols-outlined restaurante-icono" aria-hidden="true">storefront</span>
+                    <div>
+                        <p class="restaurante-mini-titulo">ESTAMOS DESEANDO ATENDERTE</p>
+                        <h2 id="titulo-visita">Tu visita empieza aquí</h2>
+                        <p>Organiza tu visita o ponte en contacto con nosotros.</p>
+                    </div>
+                </div>
+                <ul class="restaurante-enlaces">
+                    <li>
+                        <a href="../formularios/reserva.html">
+                            <span class="restaurante-plato-emoji" aria-hidden="true">🗓️</span>
+                            <span class="restaurante-enlace-texto"><strong>Reserva</strong><small>Solicita tu mesa</small></span>
+                            <span class="material-symbols-outlined restaurante-flecha" aria-hidden="true">arrow_forward</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="../formularios/contacto.html">
+                            <span class="restaurante-plato-emoji" aria-hidden="true">✉️</span>
+                            <span class="restaurante-enlace-texto"><strong>Contáctanos</strong><small>Envíanos un mensaje</small></span>
+                            <span class="material-symbols-outlined restaurante-flecha" aria-hidden="true">arrow_forward</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="../formularios/reseña_platos.html">
+                            <span class="restaurante-plato-emoji" aria-hidden="true">⭐</span>
+                            <span class="restaurante-enlace-texto"><strong>Reseñas de platos</strong><small>Comparte tu opinión</small></span>
+                            <span class="material-symbols-outlined restaurante-flecha" aria-hidden="true">arrow_forward</span>
+                        </a>
+                    </li>
+                </ul>
+            </section>
+        </div>
+
+        <p class="restaurante-frase-final">🥠 Gracias por elegir Restaurante Zhu. ¡Esperamos verte pronto!</p>
     </main>
-    <footer class="barra">© 2026</footer>
+
+    <footer class="barra restaurante-pie">
+        <p>© 2026 Restaurante Zhu · Todos los sabores, una sola mesa.</p>
+    </footer>
 </body>
 </html>
