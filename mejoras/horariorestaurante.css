@@ -78,3 +78,519 @@ tbody tr:hover {
         padding: 0.35rem;
     }
 }
+
+
+/* =========================================================
+   HORARIO DEL RESTAURANTE ZHU: DISEÑO COLORIDO CON DETALLES
+   ILUSTRADOS DE COMIDA Y TABLA ADAPTABLE
+   ========================================================= */
+
+/* Cabecera propia del horario con degradado cálido */
+body.horario-restaurante-page header.horario-cabecera {
+    position: relative;
+    overflow: hidden;
+    padding: 1.8rem 1rem 1.6rem;
+    color: #fffaf0;
+    background: linear-gradient(120deg, #8f251e, #c94b2c 55%, #e18b3b);
+    border-bottom: 0.3rem solid #f4c76d;
+}
+
+/* Contenido centrado de la cabecera */
+.horario-cabecera-contenido {
+    position: relative;
+    z-index: 1;
+}
+
+/* Etiqueta pequeña con el nombre del restaurante */
+.horario-etiqueta {
+    display: inline-block;
+    margin-bottom: 0.35rem;
+    padding: 0.25rem 0.85rem;
+    color: #7d2c20;
+    background: #ffe4a8;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 2rem;
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+/* Título principal del horario */
+body.horario-restaurante-page .horario-cabecera h1 {
+    margin: 0.2rem 0;
+    color: #ffffff;
+    font-size: clamp(1.8rem, 4vw, 2.6rem);
+    text-shadow: 0.08rem 0.12rem 0.2rem rgba(75, 20, 12, 0.35);
+}
+
+/* Frase secundaria bajo el título */
+.horario-cabecera p {
+    margin: 0.25rem 0 0;
+    color: #fff3d8;
+    font-size: 1.05rem;
+}
+
+/* Navegación en tono oscuro para contrastar con la cabecera */
+body.horario-restaurante-page nav.horario-navegacion {
+    padding: 0.85rem 1rem;
+    background: #69251f;
+    border-bottom: 0.15rem solid #e8ad55;
+}
+
+/* Enlace para volver al menú */
+.horario-navegacion a {
+    display: inline-block;
+    padding: 0.35rem 1rem;
+    color: #fff8e9;
+    border: 1px solid rgba(255, 232, 190, 0.45);
+    border-radius: 2rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 180ms ease, transform 180ms ease;
+}
+
+/* Realce del enlace al pasar el puntero */
+.horario-navegacion a:hover {
+    color: #69251f;
+    background: #ffe2a1;
+    text-decoration: none;
+    transform: translateY(-2px);
+}
+
+/* Panel exterior en crema con borde y sombra dorados */
+body.horario-restaurante-page main.horario-main {
+    position: relative;
+    width: min(94%, 1240px);
+    max-width: 1240px;
+    min-height: 0;
+    margin: 2rem auto;
+    padding: clamp(1.1rem, 3vw, 2.4rem);
+    overflow: hidden;
+    color: #493126;
+    background: linear-gradient(145deg, rgba(255, 250, 235, 0.98), rgba(255, 232, 202, 0.96));
+    border: 2px solid #e1a34b;
+    border-radius: 1.5rem;
+    box-shadow: 0 1rem 2.4rem rgba(35, 12, 8, 0.34);
+    text-align: left;
+}
+
+/* Cabecera de bienvenida con distribución flexible */
+.horario-intro {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+    padding: 1.35rem 1.6rem;
+    background: linear-gradient(110deg, #fff0cb, #ffe0c4);
+    border: 1px solid #efc27b;
+    border-radius: 1.1rem;
+}
+
+/* Texto de introducción */
+.horario-intro-texto {
+    flex: 1 1 24rem;
+}
+
+/* Pequeña llamada superior */
+.horario-ceja {
+    margin: 0 0 0.25rem;
+    color: #b34a2c;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+}
+
+/* Título de bienvenida */
+.horario-intro h2 {
+    margin: 0.15rem 0 0.35rem;
+    color: #783126;
+    font-size: clamp(1.3rem, 2.5vw, 1.9rem);
+}
+
+/* Descripción de bienvenida */
+.horario-intro-texto > p:last-child {
+    margin: 0;
+    color: #765443;
+}
+
+/* Grupo de stickers de comida */
+.horario-stickers {
+    display: flex;
+    flex: 0 1 auto;
+    align-items: center;
+    justify-content: center;
+    gap: 0.65rem;
+    padding: 0.4rem;
+}
+
+/* Cada sticker de comida */
+.horario-sticker {
+    display: grid;
+    width: clamp(3.1rem, 5vw, 4.2rem);
+    aspect-ratio: 1;
+    place-items: center;
+    background: #fffdf7;
+    border: 2px solid #f1c47b;
+    border-radius: 1rem 1rem 1rem 0.35rem;
+    box-shadow: 0 0.3rem 0.65rem rgba(119, 67, 34, 0.18);
+    font-size: clamp(1.65rem, 3vw, 2.35rem);
+    animation: flotar-sticker-horario 4s ease-in-out infinite;
+}
+
+/* Variar el ángulo y el tiempo de los stickers */
+.sticker-noodles {
+    transform: rotate(5deg);
+    animation-delay: 0.45s;
+}
+
+.sticker-sushi {
+    transform: rotate(-5deg);
+    animation-delay: 0.9s;
+}
+
+.sticker-shrimp {
+    transform: rotate(4deg);
+    animation-delay: 1.35s;
+}
+
+/* Movimiento suave de los stickers */
+@keyframes flotar-sticker-horario {
+    0%, 100% { translate: 0 0; }
+    50% { translate: 0 -0.45rem; }
+}
+
+/* Tarjeta interior que contiene la tabla */
+.horario-tarjeta {
+    padding: clamp(1rem, 2.5vw, 1.8rem);
+    background: rgba(255, 255, 255, 0.84);
+    border: 1px solid #edc98e;
+    border-radius: 1.25rem;
+    box-shadow: 0 0.5rem 1.3rem rgba(110, 63, 31, 0.12);
+}
+
+/* Cabecera de la tarjeta del horario */
+.horario-tarjeta-cabecera {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    margin-bottom: 0.8rem;
+}
+
+/* Icono del reloj */
+.horario-tarjeta-icono {
+    display: grid;
+    width: 3.2rem;
+    height: 3.2rem;
+    flex: 0 0 3.2rem;
+    place-items: center;
+    color: #fff;
+    background: linear-gradient(145deg, #d84f32, #a92c25);
+    border-radius: 1rem;
+    font-size: 1.65rem;
+    box-shadow: 0 0.25rem 0.6rem rgba(151, 47, 32, 0.25);
+}
+
+/* Título de la tarjeta */
+.horario-tarjeta-cabecera h2 {
+    margin: 0;
+    color: #783126;
+    font-size: 1.35rem;
+}
+
+/* Descripción de la tarjeta */
+.horario-tarjeta-cabecera p {
+    margin: 0.1rem 0 0;
+    color: #806451;
+    font-size: 0.92rem;
+}
+
+/* Sello decorativo de inspiración oriental */
+.horario-sello {
+    display: grid;
+    width: 3.5rem;
+    height: 3.5rem;
+    flex: 0 0 3.5rem;
+    place-content: center;
+    margin-left: auto;
+    color: #fff5dc;
+    background: #b93629;
+    border: 2px dashed #ffd98c;
+    border-radius: 50%;
+    font-size: 0.68rem;
+    font-weight: 700;
+    line-height: 1.2;
+    text-align: center;
+    transform: rotate(8deg);
+}
+
+/* Desplazamiento horizontal accesible de la tabla en pantallas estrechas */
+.horario-tabla-scroll {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 0.85rem;
+}
+
+/* Tabla con anchos uniformes y bordes cálidos */
+table.horario-tabla {
+    width: 100%;
+    min-width: 760px;
+    margin: 0;
+    border-collapse: separate;
+    border-spacing: 0;
+    overflow: hidden;
+}
+
+/* Título de la tabla */
+.horario-tabla caption {
+    padding: 0.65rem;
+    color: #8d3929;
+    font-size: 1.08rem;
+    font-weight: 700;
+    caption-side: top;
+}
+
+/* Celdas de la tabla */
+.horario-tabla th,
+.horario-tabla td {
+    padding: 1rem 0.7rem;
+    border-right: 1px solid #f0d8b8;
+    border-bottom: 1px solid #f0d8b8;
+    color: #50382b;
+    text-align: center;
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+/* Cabecera superior en degradado coral */
+.horario-tabla thead th {
+    color: #ffffff;
+    background: linear-gradient(115deg, #bd3b2b, #e46b3c);
+    border-color: rgba(255, 255, 255, 0.2);
+    font-weight: 700;
+}
+
+/* Esquina superior izquierda diferenciada */
+.horario-tabla thead th:first-child {
+    background: #8f2d25;
+}
+
+/* Celdas de los nombres de turno */
+.horario-tabla tbody th {
+    color: #713923;
+    background: #ffdfa0;
+    font-weight: 700;
+}
+
+/* Turno de mañana con tono amarillo suave */
+.horario-tabla td.turno-manana {
+    background: #fff4d3;
+}
+
+/* Turno de tarde con tono coral claro */
+.horario-tabla td.turno-tarde {
+    background: #ffe5dc;
+}
+
+/* Realce sutil de las filas al pasar el puntero */
+.horario-tabla tbody tr:hover th,
+.horario-tabla tbody tr:hover td {
+    filter: brightness(0.94);
+    transition: filter 160ms ease;
+}
+
+/* Celda de descanso del miércoles */
+.horario-tabla td.horario-descanso {
+    min-width: 9.5rem;
+    color: #285d48;
+    background: #dff1d9;
+    white-space: normal;
+}
+
+/* Icono de descanso */
+.horario-descanso > span {
+    display: block;
+    margin-bottom: 0.25rem;
+    font-size: 1.5rem;
+}
+
+/* Texto principal del descanso */
+.horario-descanso strong {
+    display: block;
+    color: #285d48;
+    font-size: 1.05rem;
+    text-transform: uppercase;
+}
+
+/* Nota secundaria del descanso */
+.horario-descanso small {
+    display: block;
+    margin-top: 0.2rem;
+    color: #4b725f;
+    font-size: 0.82rem;
+}
+
+/* Fila de días festivos */
+.horario-tabla tfoot th,
+.horario-tabla tfoot td {
+    color: #fff8e9;
+    background: #7f3930;
+    border-color: #9d5a45;
+    font-weight: 700;
+}
+
+/* Texto de cierre durante los festivos */
+.horario-tabla td.horario-festivos {
+    letter-spacing: 0.08em;
+}
+
+/* Leyenda de los colores de la tabla */
+.horario-leyenda {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem 1.3rem;
+    margin-top: 1rem;
+    color: #775640;
+    font-size: 0.88rem;
+}
+
+/* Cada elemento de la leyenda */
+.horario-leyenda span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+/* Muestras de color de la leyenda */
+.horario-leyenda i {
+    display: inline-block;
+    width: 0.8rem;
+    height: 0.8rem;
+    border: 1px solid rgba(80, 56, 43, 0.15);
+    border-radius: 0.25rem;
+}
+
+/* Color de mediodía */
+.leyenda-manana {
+    background: #fff4d3;
+}
+
+/* Color de noche */
+.leyenda-tarde {
+    background: #ffe5dc;
+}
+
+/* Color de cierre */
+.leyenda-cerrado {
+    background: #dff1d9;
+}
+
+/* Mensaje final con decoración de comida */
+.horario-mensaje {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1.35rem;
+    padding: 1rem 1.25rem;
+    color: #fff7e8;
+    background: linear-gradient(105deg, #8d3128, #bd4d32);
+    border: 1px solid #e6ad61;
+    border-radius: 1rem;
+    box-shadow: 0 0.35rem 0.8rem rgba(100, 39, 25, 0.16);
+}
+
+/* Emoji principal del mensaje */
+.horario-mensaje-emoji {
+    font-size: 2.25rem;
+}
+
+/* Texto del mensaje final */
+.horario-mensaje strong {
+    display: block;
+    font-size: 1.05rem;
+}
+
+/* Descripción del mensaje final */
+.horario-mensaje p {
+    margin: 0.15rem 0 0;
+    color: #ffebcf;
+    font-size: 0.9rem;
+}
+
+/* Decoración lateral del mensaje */
+.horario-mensaje-decoracion {
+    margin-left: auto;
+    font-size: 1.65rem;
+    white-space: nowrap;
+}
+
+/* Pie de página a juego con los colores del horario */
+body.horario-restaurante-page footer.horario-pie {
+    margin-top: 0;
+    padding: 1.1rem;
+    color: #fff8eb;
+    background: #69251f;
+    border-top: 0.2rem solid #e8ad55;
+}
+
+/* Ajustes de distribución en tabletas */
+@media (max-width: 760px) {
+    .horario-intro {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .horario-stickers {
+        align-self: center;
+    }
+
+    .horario-sello {
+        display: none;
+    }
+
+    .horario-mensaje-decoracion {
+        display: none;
+    }
+}
+
+/* Ajustes para móviles */
+@media (max-width: 520px) {
+    body.horario-restaurante-page main.horario-main {
+        width: calc(100% - 1rem);
+        margin: 0.75rem auto;
+        padding: 0.8rem;
+        border-radius: 1rem;
+    }
+
+    .horario-intro {
+        padding: 1rem;
+    }
+
+    .horario-stickers {
+        flex-wrap: wrap;
+    }
+
+    .horario-tarjeta {
+        padding: 0.75rem;
+    }
+
+    .horario-tarjeta-cabecera {
+        align-items: flex-start;
+    }
+
+    .horario-mensaje {
+        align-items: flex-start;
+        padding: 0.85rem;
+    }
+}
+
+/* Accesibilidad: desactivar el movimiento si el usuario lo prefiere */
+@media (prefers-reduced-motion: reduce) {
+    .horario-sticker {
+        animation: none;
+    }
+
+    .horario-navegacion a {
+        transition: none;
+    }
+}
