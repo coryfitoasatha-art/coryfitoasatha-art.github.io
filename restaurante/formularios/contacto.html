@@ -5,35 +5,38 @@
     <meta charset="UTF-8">
     <link rel="stylesheet" type="text/css" href="/mejoras/styles.css"/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="author" content="Cristina Corina Tnasie">
+    <meta name="author" content="Cristina Corina Tanasie">
     <meta name="description" content="Formulario de contacto del restaurante">
     <meta name="keywords" content="restaurante, contacto, mensaje, formulario">
     <title>Envíenos su mensaje</title>
     <link rel="icon" type="image/x-icon" href="../img/favicon.ico">  
 </head>
-    <nav>
-        <a href="../pdf/index.html">Volver al Restaurante</a>
-    </nav>
 <body>
-
-    <h1>Envíenos su mensaje</h1>
+    <header><h1>Envíenos su mensaje</h1></header>
+    <nav><a href="../pdf/index.html">Volver al Restaurante</a></nav>
+    <main>
 
     <form action="#" method="post">
 
         <!-- Fila 1: Nombre, Correo y Teléfono -->
-        <input type="text" name="nombre" placeholder="Su nombre" style="width: 200px;">
+        <label for="nombre">Nombre</label>
+        <input id="nombre" type="text" name="nombre" placeholder="Su nombre" autocomplete="name" required style="width: 200px;">
 
-        <input type="email" name="email" placeholder="Su correo electrónico" style="width: 200px;">
+        <label for="email">Correo electrónico</label>
+        <input id="email" type="email" name="email" placeholder="Su correo electrónico" autocomplete="email" required style="width: 200px;">
 
-        <input type="tel" name="telefono" placeholder="su teléfono" style="width: 200px;">
+        <label for="telefono">Teléfono</label>
+        <input id="telefono" type="tel" name="telefono" placeholder="Su teléfono" autocomplete="tel" style="width: 200px;">
         <br><br>
 
         <!-- Fila 2: Asunto -->
-        <input type="text" name="asunto" placeholder="Asunto" style="width: 635px;">
+        <label for="asunto">Asunto</label>
+        <input id="asunto" type="text" name="asunto" placeholder="Asunto" required style="width: 635px;">
         <br><br>
 
         <!-- Fila 3: Mensaje y contador -->
-        <textarea name="mensaje" placeholder="Su mensaje" rows="8" cols="75" maxlength="500"></textarea>
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" placeholder="Su mensaje" rows="8" cols="75" maxlength="500" required></textarea>
         <br>
         <small>0 / 500</small>
         <br><br>
@@ -42,7 +45,8 @@
         <input type="submit" value="ENVIAR">
 
     </form>
-
+    </main>
+    <footer>© 2026</footer>
 </body>
 
 </html>
