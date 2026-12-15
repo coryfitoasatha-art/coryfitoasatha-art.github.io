@@ -1,51 +1,47 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
     <meta charset="UTF-8">
-    <link rel="stylesheet" type="text/css" href="../../mejoras/styles.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Cristina Corina Tanasie">
-    <meta name="description" content="Formulario de contacto del restaurante">
+    <meta name="description" content="Formulario de contacto del Restaurante Zhu">
     <meta name="keywords" content="restaurante, contacto, mensaje, formulario">
-    <title>Envíenos su mensaje</title>
-    <link rel="icon" type="image/x-icon" href="../img/favicon.ico">  
+    <link rel="stylesheet" type="text/css" href="../../mejoras/styles.css?v=20261216-restaurante">
+    <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
+    <title>Contáctanos | Restaurante Zhu</title>
 </head>
-<body class="general-page">
-    <header class="barra"><h1>Envíenos su mensaje</h1></header>
-    <nav><a href="../pdf/index.html">Volver al Restaurante</a></nav>
-    <main>
-
-    <form action="#" method="post">
-
-        <!-- Fila 1: Nombre, Correo y Teléfono -->
-        <label for="nombre">Nombre</label>
-        <input id="nombre" type="text" name="nombre" placeholder="Su nombre" autocomplete="name" required>
-
-        <label for="email">Correo electrónico</label>
-        <input id="email" type="email" name="email" placeholder="Su correo electrónico" autocomplete="email" required>
-
-        <label for="telefono">Teléfono</label>
-        <input id="telefono" type="tel" name="telefono" placeholder="Su teléfono" autocomplete="tel">
-        <br><br>
-
-        <!-- Fila 2: Asunto -->
-        <label for="asunto">Asunto</label>
-        <input id="asunto" type="text" name="asunto" placeholder="Asunto" required>
-        <br><br>
-
-        <!-- Fila 3: Mensaje y contador -->
-        <label for="mensaje">Mensaje</label>
-        <textarea id="mensaje" name="mensaje" placeholder="Su mensaje" rows="8" cols="75" maxlength="500" required></textarea>
-        <br>
-        <br><br>
-
-        <!-- Botón de envío -->
-        <input type="submit" value="ENVIAR">
-
-    </form>
+<body class="general-page form-restaurante-page formulario-contacto-page">
+    <header class="barra form-restaurante-cabecera">
+        <p class="form-restaurante-marca">🥢 RESTAURANTE ZHU</p>
+        <h1>Contáctanos</h1>
+        <p>Estamos aquí para escucharte.</p>
+    </header>
+    <nav class="form-restaurante-nav" aria-label="Navegación del formulario">
+        <a href="../pdf/index.html"><span class="material-symbols-outlined" aria-hidden="true">arrow_back</span> Volver al Restaurante</a>
+    </nav>
+    <main class="form-restaurante-main">
+        <section class="form-restaurante-intro" aria-labelledby="contacto-intro-titulo">
+            <span class="form-restaurante-intro-icono" aria-hidden="true">✉️</span>
+            <div><p class="form-restaurante-ceja">NOS GUSTARÍA SABER DE TI</p><h2 id="contacto-intro-titulo">Envíanos un mensaje</h2><p>Rellena los campos y cuéntanos cómo podemos ayudarte.</p></div>
+            <span class="form-restaurante-deco" aria-hidden="true">💬 🥠</span>
+        </section>
+        <form class="form-restaurante form-contacto" action="#" method="post">
+            <fieldset class="form-restaurante-grupo">
+                <legend><span aria-hidden="true">👤</span> Tus datos</legend>
+                <div class="form-restaurante-grid">
+                    <div class="form-campo"><label for="nombre">Nombre</label><input id="nombre" type="text" name="nombre" placeholder="Su nombre" autocomplete="name" required></div>
+                    <div class="form-campo"><label for="email">Correo electrónico</label><input id="email" type="email" name="email" placeholder="Su correo electrónico" autocomplete="email" required></div>
+                    <div class="form-campo form-campo-ancho"><label for="telefono">Teléfono <span>(opcional)</span></label><input id="telefono" type="tel" name="telefono" placeholder="Su teléfono" autocomplete="tel"></div>
+                </div>
+            </fieldset>
+            <fieldset class="form-restaurante-grupo">
+                <legend><span aria-hidden="true">📝</span> Tu mensaje</legend>
+                <div class="form-campo"><label for="asunto">Asunto</label><input id="asunto" type="text" name="asunto" placeholder="¿Sobre qué quieres hablarnos?" required></div>
+                <div class="form-campo"><label for="mensaje">Mensaje</label><textarea id="mensaje" name="mensaje" placeholder="Escribe aquí tu mensaje..." rows="8" maxlength="500" required></textarea><small class="form-ayuda">Máximo 500 caracteres.</small></div>
+            </fieldset>
+            <div class="form-restaurante-acciones"><span>💌 Tu opinión y tus preguntas son bienvenidas.</span><input type="submit" value="ENVIAR MENSAJE"></div>
+        </form>
     </main>
-    <footer class="barra">© 2026</footer>
+    <footer class="barra form-restaurante-pie">© 2026 · Restaurante Zhu</footer>
 </body>
-
 </html>
