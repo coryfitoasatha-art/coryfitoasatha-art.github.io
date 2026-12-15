@@ -575,3 +575,128 @@ footer {
         margin: 0.6rem 2%;
     }
 }
+
+
+/* Distribución en columnas de los campos personales de inscripción */
+.form-inscripcion .inscripcion-personales > div {
+    min-width: 0;
+}
+
+/* Etiquetas compactas para la ficha de inscripción */
+.form-inscripcion .inscripcion-personales label {
+    margin: 0.1rem 0 0.2rem;
+    font-size: 0.9rem;
+}
+
+/* Campos con el tamaño y la proporción del formulario de referencia */
+.form-inscripcion .inscripcion-personales input,
+.form-inscripcion .inscripcion-personales select {
+    height: 1.8rem;
+}
+
+/* Campo de dirección más ancho en la ficha */
+.form-inscripcion .inscripcion-personales .campo-direccion {
+    grid-column: span 2;
+}
+
+/* Alinear el bloque de opciones de acceso */
+.form-inscripcion .inscripcion-acceso {
+    line-height: 1.7;
+    padding-left: 3rem;
+}
+
+/* Mantener los campos pequeños de opciones en línea */
+.form-inscripcion .inscripcion-acceso input[type="text"] {
+    display: inline-block;
+    width: 10rem;
+    margin: 0.2rem;
+    padding: 0.25rem;
+}
+
+/* Distribución horizontal de datos personales del club */
+.form-club .club-fila {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 1.8rem;
+}
+
+/* Etiquetas alineadas a la derecha como en la referencia */
+.form-club .club-personales .club-fila > label,
+.form-club .club-personales .club-fila > .club-etiqueta {
+    flex: 0 0 24%;
+    width: 24%;
+    margin: 0.15rem 0;
+    text-align: right;
+}
+
+/* Opciones de estado civil y sexo en línea */
+.form-club .club-opciones {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem;
+}
+
+.form-club .club-opciones label {
+    display: inline-flex;
+    align-items: center;
+    width: auto;
+    margin: 0;
+    font-weight: 400;
+}
+
+/* Ajustes de los campos de los datos personales del club */
+.form-club .club-personales .club-fila > input,
+.form-club .club-personales .club-fila > select {
+    flex: 1;
+    width: auto;
+    margin: 0.1rem 0;
+}
+
+/* Paneles del club: separación y contraste como el ejemplo */
+.form-club .club-personales {
+    padding: 1.3rem 1.5rem;
+}
+
+.form-club .club-intereses {
+    min-height: 19rem;
+    line-height: 1.65;
+}
+
+/* Presentación de las actividades en tres columnas */
+.form-club .club-intereses input[type="checkbox"] {
+    margin-left: 0.35rem;
+}
+
+/* En pantallas pequeñas, apilar los campos sin perder legibilidad */
+@media (max-width: 700px) {
+    .form-inscripcion .inscripcion-personales {
+        grid-template-columns: 1fr;
+    }
+
+    .form-inscripcion .inscripcion-personales .campo-direccion {
+        grid-column: auto;
+    }
+
+    .form-inscripcion .inscripcion-acceso {
+        padding-left: 1rem;
+    }
+
+    .form-club .club-fila {
+        display: block;
+        margin: 0.4rem 0;
+    }
+
+    .form-club .club-personales .club-fila > label,
+    .form-club .club-personales .club-fila > .club-etiqueta {
+        display: block;
+        width: 100%;
+        text-align: left;
+    }
+
+    .form-club .club-personales .club-fila > input,
+    .form-club .club-personales .club-fila > select {
+        width: 100%;
+    }
+}
