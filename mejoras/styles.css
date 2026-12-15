@@ -1660,3 +1660,756 @@ body.inicio-practicas-page footer.inicio-pie {
         transition: none;
     }
 }
+
+
+/* =========================================================
+   PÁGINAS DE RECETAS DEL RESTAURANTE ZHU
+   ========================================================= */
+
+/* Cabecera de las recetas */
+body.receta-page header.receta-cabecera {
+    padding: 1.5rem 1rem 1.35rem;
+    color: #fff8e9;
+    background: linear-gradient(115deg, #581c1b, #a8322b 55%, #cf6736);
+    border-bottom: 0.25rem solid #e8b65f;
+}
+
+/* Marca superior de la receta */
+.receta-marca {
+    margin: 0 0 0.2rem;
+    color: #ffe2a1;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+}
+
+/* Nombre del plato en la cabecera */
+body.receta-page .receta-cabecera h1 {
+    margin: 0.1rem 0;
+    color: #ffffff;
+    font-size: clamp(1.8rem, 3.5vw, 2.45rem);
+}
+
+/* Frase secundaria bajo el título */
+.receta-cabecera > p:last-child {
+    margin: 0.25rem 0 0;
+    color: #ffebcf;
+}
+
+/* Navegación interna de las recetas */
+body.receta-page nav.receta-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.55rem;
+    padding: 0.75rem;
+    background: #351919;
+    border-bottom: 1px solid #d59a4c;
+}
+
+/* Enlaces de navegación de las recetas */
+.receta-nav a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    margin: 0;
+    padding: 0.4rem 0.85rem;
+    color: #fff6e6;
+    border: 1px solid rgba(255, 230, 185, 0.3);
+    border-radius: 2rem;
+    text-decoration: none;
+    transition: color 180ms ease, background-color 180ms ease, transform 180ms ease;
+}
+
+/* Efecto hover de los enlaces de navegación */
+.receta-nav a:hover {
+    color: #61231d;
+    background: #ffe0a0;
+    text-decoration: none;
+    transform: translateY(-2px);
+}
+
+/* Panel principal de la receta */
+body.receta-page main.receta-main {
+    width: min(94%, 1180px);
+    max-width: 1180px;
+    min-height: 0;
+    margin: 1.7rem auto;
+    padding: clamp(1rem, 2.5vw, 1.8rem);
+    color: #493126;
+    background: rgba(255, 249, 237, 0.97);
+    border: 2px solid #c58a3b;
+    border-radius: 1.2rem;
+    box-shadow: 0 0.8rem 2rem rgba(42, 18, 12, 0.28);
+    text-align: left;
+}
+
+/* Cabecera visual con descripción y fotografía */
+.receta-presentacion {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(18rem, 1.1fr);
+    align-items: center;
+    gap: clamp(1rem, 2.4vw, 2rem);
+    margin-bottom: 1.4rem;
+    padding: clamp(0.85rem, 2vw, 1.35rem);
+    background: linear-gradient(115deg, #fff0d2, #f8d7bd);
+    border: 1px solid #e8c18c;
+    border-radius: 1rem;
+}
+
+/* Texto de presentación de la receta */
+.receta-presentacion-texto {
+    padding: 0.3rem;
+}
+
+/* Etiqueta pequeña de la receta */
+.receta-ceja {
+    margin: 0 0 0.4rem;
+    color: #a8462d;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+/* Título de presentación */
+.receta-presentacion h2 {
+    margin: 0 0 0.6rem;
+    color: #68291f;
+    font-size: clamp(1.45rem, 2.6vw, 2rem);
+    line-height: 1.2;
+}
+
+/* Descripción de presentación */
+.receta-presentacion-texto > p:not(.receta-ceja) {
+    margin: 0;
+    color: #705746;
+}
+
+/* Etiquetas informativas de la receta */
+.receta-etiquetas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-top: 0.9rem;
+}
+
+/* Estilo de cada etiqueta */
+.receta-etiquetas span {
+    padding: 0.25rem 0.65rem;
+    color: #793b28;
+    background: #fffaf0;
+    border: 1px solid #edc58b;
+    border-radius: 2rem;
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+
+/* Marco de la fotografía de la receta */
+.receta-fotografia {
+    position: relative;
+    margin: 0;
+    overflow: hidden;
+    background: #5b261c;
+    border: 3px solid #ffffff;
+    border-radius: 0.9rem;
+    box-shadow: 0 0.35rem 0.9rem rgba(72, 30, 20, 0.2);
+}
+
+/* Imagen de la receta */
+body.receta-page main.receta-main .receta-fotografia img {
+    width: 100%;
+    max-height: 19rem;
+    margin: 0;
+    object-fit: cover;
+    border-radius: 0;
+    transition: transform 400ms ease;
+}
+
+/* Acercamiento suave de la fotografía */
+.receta-fotografia:hover img {
+    transform: scale(1.035);
+}
+
+/* Pie de foto */
+.receta-fotografia figcaption {
+    position: absolute;
+    right: 0.7rem;
+    bottom: 0.7rem;
+    padding: 0.25rem 0.7rem;
+    color: #ffffff;
+    background: rgba(54, 22, 17, 0.86);
+    border: 1px solid rgba(255, 225, 170, 0.55);
+    border-radius: 2rem;
+    font-size: 0.78rem;
+}
+
+/* Distribución en dos columnas de ingredientes y elaboración */
+.receta-columnas {
+    display: grid;
+    grid-template-columns: minmax(15rem, 0.78fr) minmax(0, 1.22fr);
+    align-items: start;
+    gap: 1.1rem;
+}
+
+/* Tarjetas de ingredientes y pasos */
+.receta-tarjeta {
+    min-width: 0;
+    padding: clamp(1rem, 2vw, 1.35rem);
+    background: #ffffff;
+    border: 1px solid #ead3b0;
+    border-radius: 1rem;
+    box-shadow: 0 0.3rem 0.85rem rgba(92, 48, 25, 0.08);
+}
+
+/* Cabecera de cada tarjeta */
+.receta-titulo-tarjeta {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    margin-bottom: 0.8rem;
+    padding-bottom: 0.7rem;
+    border-bottom: 1px solid #ead8bd;
+}
+
+/* Icono de cada tarjeta */
+.receta-titulo-tarjeta > .material-symbols-outlined {
+    display: grid;
+    width: 2.8rem;
+    height: 2.8rem;
+    flex: 0 0 2.8rem;
+    place-items: center;
+    color: #ffffff;
+    background: linear-gradient(145deg, #b63229, #e06c3a);
+    border-radius: 0.8rem;
+    font-size: 1.5rem;
+}
+
+/* Texto superior de la tarjeta */
+.receta-titulo-tarjeta p {
+    margin: 0;
+    color: #a64b31;
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+}
+
+/* Título de ingredientes o elaboración */
+.receta-titulo-tarjeta h2 {
+    margin: 0.05rem 0 0;
+    color: #64291f;
+    font-size: 1.35rem;
+}
+
+/* Lista de ingredientes con viñetas cuadradas */
+body.receta-page main ul.receta-lista-ingredientes {
+    display: block;
+    width: 100%;
+    max-width: none;
+    margin: 0.2rem 0 0;
+    padding-left: 1.35rem;
+    list-style-type: square;
+    text-align: left;
+}
+
+/* Separación y línea de cada ingrediente */
+.receta-lista-ingredientes li {
+    margin: 0;
+    padding: 0.48rem 0.15rem;
+    color: #584536;
+    border-bottom: 1px dashed #eadfcf;
+}
+
+/* Color de las viñetas de ingredientes */
+.receta-lista-ingredientes li::marker {
+    color: #c05232;
+}
+
+/* Lista numerada de elaboración */
+body.receta-page main ol.receta-pasos {
+    display: block;
+    width: 100%;
+    max-width: none;
+    margin: 0.2rem 0 0;
+    padding-left: 2rem;
+    text-align: left;
+}
+
+/* Espaciado de los pasos */
+.receta-pasos li {
+    margin: 0 0 0.65rem;
+    padding: 0.35rem 0.45rem;
+    color: #584536;
+    border-bottom: 1px dashed #eadfcf;
+}
+
+/* Números de los pasos destacados en coral */
+.receta-pasos li::marker {
+    color: #b94130;
+    font-weight: 700;
+}
+
+/* Caja de descarga del PDF */
+.receta-descarga {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    margin-top: 1.25rem;
+    padding: 0.9rem 1rem;
+    color: #5c3025;
+    background: linear-gradient(110deg, #fff0d1, #f8ddbd);
+    border: 1px solid #e4bd80;
+    border-radius: 0.85rem;
+}
+
+/* Icono de descarga */
+.receta-descarga > .material-symbols-outlined {
+    color: #b53c2d;
+    font-size: 1.8rem;
+}
+
+/* Texto de descarga */
+.receta-descarga div {
+    flex: 1;
+}
+
+/* Título de descarga */
+.receta-descarga strong {
+    color: #68291f;
+}
+
+/* Descripción de descarga */
+.receta-descarga p {
+    margin: 0.1rem 0 0;
+    color: #765d4a;
+    font-size: 0.85rem;
+}
+
+/* Botón para descargar el PDF */
+.receta-descarga a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.55rem 0.85rem;
+    color: #ffffff;
+    background: #9e332b;
+    border-radius: 2rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 180ms ease, transform 180ms ease;
+}
+
+/* Hover del botón de descarga */
+.receta-descarga a:hover {
+    color: #ffffff;
+    background: #70231e;
+    text-decoration: none;
+    transform: translateY(-2px);
+}
+
+/* Enlace final para volver al menú de recetas */
+.receta-volver {
+    margin: 1rem 0 0;
+    text-align: center;
+}
+
+/* Pie de página de las recetas */
+body.receta-page footer.receta-pie {
+    margin-top: 0;
+    padding: 1rem;
+    color: #fff7e8;
+    background: #351919;
+    border-top: 0.2rem solid #d59a4c;
+}
+
+/* Adaptación de las recetas en tabletas */
+@media (max-width: 820px) {
+    .receta-presentacion {
+        grid-template-columns: 1fr;
+    }
+
+    .receta-columnas {
+        grid-template-columns: 1fr;
+    }
+
+    body.receta-page main.receta-main .receta-fotografia img {
+        max-height: 22rem;
+    }
+}
+
+/* Adaptación de descarga y navegación en móviles */
+@media (max-width: 560px) {
+    body.receta-page main.receta-main {
+        width: calc(100% - 1rem);
+        margin: 0.75rem auto;
+        padding: 0.75rem;
+    }
+
+    .receta-descarga {
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .receta-descarga a {
+        margin-left: 2.6rem;
+    }
+
+    .receta-nav a {
+        font-size: 0.86rem;
+    }
+}
+
+/* Accesibilidad: quitar las transiciones si el usuario lo prefiere */
+@media (prefers-reduced-motion: reduce) {
+    .receta-nav a,
+    .receta-fotografia img,
+    .receta-descarga a {
+        transition: none;
+    }
+}
+
+
+/* =========================================================
+   FORMULARIOS DEL RESTAURANTE ZHU
+   ========================================================= */
+
+/* Cabecera común de los tres formularios */
+body.form-restaurante-page header.form-restaurante-cabecera {
+    padding: 1.45rem 1rem 1.35rem;
+    color: #fff8e9;
+    background: linear-gradient(115deg, #581c1b, #a8322b 55%, #cf6736);
+    border-bottom: 0.25rem solid #e8b65f;
+}
+
+/* Marca del restaurante en la cabecera */
+.form-restaurante-marca {
+    margin: 0 0 0.15rem;
+    color: #ffe2a1;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+}
+
+/* Título de cada formulario */
+body.form-restaurante-page .form-restaurante-cabecera h1 {
+    margin: 0.1rem 0;
+    color: #ffffff;
+    font-size: clamp(1.8rem, 3.5vw, 2.35rem);
+}
+
+/* Texto secundario de cabecera */
+.form-restaurante-cabecera > p:last-child {
+    margin: 0.2rem 0 0;
+    color: #ffebcf;
+}
+
+/* Navegación de vuelta al restaurante */
+body.form-restaurante-page nav.form-restaurante-nav {
+    padding: 0.75rem;
+    background: #351919;
+    border-bottom: 1px solid #d59a4c;
+}
+
+/* Enlace de navegación del formulario */
+.form-restaurante-nav a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    margin: 0;
+    padding: 0.4rem 0.9rem;
+    color: #fff6e6;
+    border: 1px solid rgba(255, 230, 185, 0.3);
+    border-radius: 2rem;
+    text-decoration: none;
+    transition: color 180ms ease, background-color 180ms ease, transform 180ms ease;
+}
+
+/* Efecto hover del enlace de vuelta */
+.form-restaurante-nav a:hover {
+    color: #61231d;
+    background: #ffe0a0;
+    text-decoration: none;
+    transform: translateY(-2px);
+}
+
+/* Panel de contenido principal de los formularios */
+body.form-restaurante-page main.form-restaurante-main {
+    width: min(94%, 980px);
+    max-width: 980px;
+    min-height: 0;
+    margin: 1.7rem auto;
+    padding: clamp(1rem, 2.5vw, 1.8rem);
+    color: #493126;
+    background: rgba(255, 249, 237, 0.97);
+    border: 2px solid #c58a3b;
+    border-radius: 1.2rem;
+    box-shadow: 0 0.8rem 2rem rgba(42, 18, 12, 0.28);
+    text-align: left;
+}
+
+/* Bloque de introducción de cada formulario */
+.form-restaurante-intro {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    margin-bottom: 1.2rem;
+    padding: 1rem 1.1rem;
+    background: linear-gradient(110deg, #fff0d2, #f7d9bd);
+    border: 1px solid #e8c18c;
+    border-radius: 0.95rem;
+}
+
+/* Icono grande de la introducción */
+.form-restaurante-intro-icono {
+    display: grid;
+    width: 3.2rem;
+    height: 3.2rem;
+    flex: 0 0 3.2rem;
+    place-items: center;
+    color: #ffffff;
+    background: linear-gradient(145deg, #b63229, #e06c3a);
+    border-radius: 0.9rem;
+    font-size: 1.65rem;
+}
+
+/* Texto superior de la introducción */
+.form-restaurante-ceja {
+    margin: 0;
+    color: #a64b31;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+}
+
+/* Título de introducción */
+.form-restaurante-intro h2 {
+    margin: 0.05rem 0 0.1rem;
+    color: #68291f;
+    font-size: 1.4rem;
+}
+
+/* Descripción de introducción */
+.form-restaurante-intro div > p:last-child {
+    margin: 0;
+    color: #765d4a;
+    font-size: 0.9rem;
+}
+
+/* Stickers decorativos del formulario */
+.form-restaurante-deco {
+    margin-left: auto;
+    font-size: 1.75rem;
+    white-space: nowrap;
+}
+
+/* Formulario sin el estilo genérico para aplicar el diseño propio */
+body.form-restaurante-page form.form-restaurante {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    text-align: left;
+}
+
+/* Bloques agrupados mediante fieldset */
+.form-restaurante .form-restaurante-grupo {
+    margin: 0 0 1rem;
+    padding: 1.1rem 1.2rem 1.2rem;
+    background: #ffffff;
+    border: 1px solid #e6c99f;
+    border-left: 0.3rem solid #c64b30;
+    border-radius: 0.85rem;
+}
+
+/* Alternar el acento de los bloques */
+.form-restaurante .form-restaurante-grupo:nth-of-type(even) {
+    border-left-color: #d29a3d;
+}
+
+/* Leyenda de los bloques del formulario */
+.form-restaurante .form-restaurante-grupo legend {
+    padding: 0 0.5rem;
+    color: #773126;
+    background: #fff9ef;
+    border-radius: 0.35rem;
+    font-weight: 700;
+}
+
+/* Cuadrícula para colocar los campos en columnas */
+.form-restaurante-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem 1rem;
+}
+
+/* Campo individual del formulario */
+.form-restaurante .form-campo {
+    min-width: 0;
+}
+
+/* Campos que ocupan toda la fila */
+.form-restaurante .form-campo-ancho {
+    grid-column: 1 / -1;
+}
+
+/* Etiquetas de los campos */
+.form-restaurante .form-campo label {
+    display: block;
+    margin: 0 0 0.25rem;
+    color: #50382b;
+    font-weight: 700;
+}
+
+/* Aclaraciones opcionales junto a las etiquetas */
+.form-restaurante .form-campo label span {
+    color: #8b796a;
+    font-size: 0.82rem;
+    font-weight: 400;
+}
+
+/* Campos de texto y selección con bordes cálidos */
+body.form-restaurante-page form.form-restaurante .form-campo input,
+body.form-restaurante-page form.form-restaurante .form-campo select,
+body.form-restaurante-page form.form-restaurante .form-campo textarea {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-height: 2.8rem;
+    margin: 0;
+    padding: 0.65rem 0.75rem;
+    color: #493126;
+    background: #fffdf9;
+    border: 1px solid #d9c6a9;
+    border-radius: 0.55rem;
+    font: inherit;
+}
+
+/* Área de texto ajustable */
+body.form-restaurante-page form.form-restaurante .form-campo textarea {
+    min-height: 8rem;
+    resize: vertical;
+}
+
+/* Resaltar el campo que está activo */
+body.form-restaurante-page form.form-restaurante .form-campo input:focus,
+body.form-restaurante-page form.form-restaurante .form-campo select:focus,
+body.form-restaurante-page form.form-restaurante .form-campo textarea:focus {
+    outline: 2px solid rgb(198, 102, 62);
+    outline-offset: 2px;
+    border-color: #b74b32;
+}
+
+/* Texto de ayuda junto a un campo */
+.form-restaurante .form-ayuda {
+    display: block;
+    margin-top: 0.25rem;
+    color: #806858;
+    font-size: 0.8rem;
+}
+
+/* Zona de acciones y botón de envío */
+.form-restaurante-acciones {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 1rem;
+    padding: 0.9rem 1rem;
+    background: linear-gradient(110deg, #fff0d2, #f7d9bd);
+    border: 1px solid #e8c18c;
+    border-radius: 0.85rem;
+}
+
+/* Mensaje breve junto al botón */
+.form-restaurante-acciones > span {
+    color: #76513b;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* Botones de envío del restaurante */
+body.form-restaurante-page form.form-restaurante input[type="submit"] {
+    flex: 0 0 auto;
+    margin: 0;
+    padding: 0.7rem 1.15rem;
+    color: #ffffff;
+    background: linear-gradient(115deg, #a52c25, #cf5831);
+    border: 1px solid #8e271f;
+    border-radius: 2rem;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+}
+
+/* Efecto hover del botón de envío */
+body.form-restaurante-page form.form-restaurante input[type="submit"]:hover {
+    color: #ffffff;
+    background: linear-gradient(115deg, #7d201d, #ad3b27);
+    box-shadow: 0 0.35rem 0.75rem rgba(132, 44, 29, 0.24);
+    transform: translateY(-2px);
+}
+
+/* Enlace de política de privacidad */
+.form-restaurante-privacidad {
+    margin: 0.8rem 0 0;
+    color: #806858;
+    text-align: center;
+}
+
+/* Pie común de los formularios */
+body.form-restaurante-page footer.form-restaurante-pie {
+    margin-top: 0;
+    padding: 1rem;
+    color: #fff7e8;
+    background: #351919;
+    border-top: 0.2rem solid #d59a4c;
+}
+
+/* Ajustes de los formularios en pantallas estrechas */
+@media (max-width: 680px) {
+    body.form-restaurante-page main.form-restaurante-main {
+        width: calc(100% - 1rem);
+        margin: 0.75rem auto;
+        padding: 0.75rem;
+    }
+
+    .form-restaurante-intro {
+        align-items: flex-start;
+        padding: 0.8rem;
+    }
+
+    .form-restaurante-deco {
+        display: none;
+    }
+
+    .form-restaurante-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-restaurante .form-campo-ancho {
+        grid-column: auto;
+    }
+
+    .form-restaurante-acciones {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .form-restaurante-acciones input[type="submit"] {
+        width: 100%;
+    }
+}
+
+/* Accesibilidad: quitar transiciones cuando el usuario prefiere menos movimiento */
+@media (prefers-reduced-motion: reduce) {
+    .receta-nav a,
+    .receta-fotografia img,
+    .receta-descarga a,
+    .form-restaurante-nav a,
+    .form-restaurante-acciones input[type="submit"] {
+        transition: none;
+    }
+}
