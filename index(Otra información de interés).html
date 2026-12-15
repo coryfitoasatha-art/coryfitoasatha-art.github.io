@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <link rel="stylesheet" type="text/css" href="/mejoras/styles.css"/>
+    <link rel="stylesheet" type="text/css" href="mejoras/styles.css"/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Cristina Corina Tanasie">
     <meta name="description" content="Formularios de la práctica: hoja de inscripción y cuestionario del club Amigos de la informática">
@@ -15,11 +15,11 @@
     <nav>
         <a href="index.html">Volver a la página principal</a>
     </nav>
-    <main>
-        <h2>Hoja De Inscripción En Los Ciclos Formativos De Grado Superior</h2>
+    <main class="formularios-practica">
+        <h1 class="titulo-inscripcion">HOJA DE INSCRIPCIÓN<br>EN LOS CICLOS FORMATIVOS DE GRADO SUPERIOR</h1>
 
-        <form>
-            <fieldset>
+        <form class="form-inscripcion">
+            <fieldset class="inscripcion-personales">
                 <legend>Datos Personales</legend>
                 Nombre:<br>
                 <input type="text" name="nombre"><br>
@@ -48,7 +48,7 @@
                 <input type="text" name="codigo_postal">
             </fieldset>
 
-            <fieldset>
+            <fieldset class="inscripcion-acceso">
                 <legend>Forma de Acceso</legend>
                 <input type="radio" name="acceso" value="directo">
                 Directo
@@ -62,7 +62,7 @@
                 <input type="radio" name="acceso" value="prueba_libre"> Prueba Libre
             </fieldset>
 
-            <fieldset>
+            <fieldset class="inscripcion-documentos">
                 <legend>Documentos Adjuntados</legend>
                 <input type="checkbox" name="doc_dni"> Fotocopia DNI
                 <input type="checkbox" name="doc_certificado"> Certificado Académico<br>
@@ -76,10 +76,10 @@
 
         <hr>
 
-        <h2>Rellena el siguiente cuestionario para formar parte del club de "Amigos de la informática"</h2>
+        <h2 class="titulo-club">Rellena el siguiente cuestionario para formar parte del club de<br> "Amigos de la informática"</h2>
 
-        <form>
-            <fieldset>
+        <form class="form-club">
+            <fieldset class="club-personales">
                 <legend>Datos personales</legend>
                 Nombre:<br>
                 <input type="text" name="nombre" size="40"><br>
@@ -109,7 +109,7 @@
                 <input type="radio" name="sexo" value="mujer"> Mujer
             </fieldset>
 
-            <fieldset>
+            <fieldset class="club-intereses">
                 <legend>Otra información de interés</legend>
                 <b>Seleccione los componentes electrónicos con los que habitualmente trabajas:</b><br>
                 <select name="componentes" multiple size="4">
