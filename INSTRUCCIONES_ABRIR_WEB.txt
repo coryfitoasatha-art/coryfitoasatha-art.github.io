@@ -1,0 +1,23 @@
+INSTRUCCIONES PARA ABRIR LA WEB
+
+Para que el navegador no muestre una ruta como C:/Users/.../index.html,
+abre el proyecto mediante el servidor local incluido.
+
+1. Descomprime todo el archivo ZIP en una carpeta.
+2. Entra en la carpeta descomprimida.
+3. Haz doble clic en ABRIR_WEB.bat.
+4. Se abrirá el navegador con esta dirección:
+   http://localhost:8000/
+5. Deja abierta la ventana negra del servidor mientras uses la web.
+6. Para cerrar el servidor, pulsa Ctrl+C en esa ventana y confirma si te lo pide.
+
+REQUISITO
+Este método necesita Python 3 instalado en el ordenador.
+El archivo ABRIR_WEB.bat intenta localizar tanto "py" como "python".
+
+IMPORTANTE
+No muevas ABRIR_WEB.bat fuera de la carpeta principal del proyecto.
+El archivo debe permanecer junto a index.html y las carpetas mejoras y restaurante.
+
+Los formularios son visuales y tienen validación del navegador, pero todavía
+necesitan un servicio externo o un backend para enviar y guardar respuestas.
